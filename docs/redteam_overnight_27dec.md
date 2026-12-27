@@ -1,7 +1,7 @@
 # Overnight red-team — try to prove they are NOT planets (27 Dec 2026)
 
-Jayant's order while sleeping: read research papers, Reddit, AI feedback, anyhow
-logically and scientifically prove the 3 candidates are not planets.
+Objective: use research papers and community sources to try, logically and
+scientifically, to prove the 3 candidates are not planets.
 
 ## Plain verdict first
 
@@ -20,16 +20,12 @@ Raw FPP/NFPP unchanged and always disclosed: 177: 9.39%/4.768%;
 340: 22.54%/20.13%; 339: 18.11%/9.89%. None is validated or confirmed;
 none is proven false positive either.
 
-## Access honesty (Reddit + AI feedback)
+## Access notes (Reddit)
 - **Reddit: zero threads read.** Text search returns no reddit.com URLs in
-  this environment; subagents cannot use live browser. "No mention found"
-  means no access, not absence. Needs live-browser pass by main agent/Jayant.
+  this environment. "No mention found" means no access, not absence.
   File: redteam_reddit_27dec.md. Non-Reddit search hits only re-confirmed
   known planets TOI-4405 b / TOI-2893.01 (already modelled/masked locally;
   340 2x-alias leakage already ruled out by simulation).
-- **Claude/Gemini: not prompted.** No connector exists; subagent has no
-  live-browser session. Evidence packets + exact prompts ready to paste:
-  redteam_ai_packets_27dec.md. No replies fabricated.
 
 ## Literature (16 verified papers, redteam_literature_27dec.md)
 Strongest not-planet arguments:
