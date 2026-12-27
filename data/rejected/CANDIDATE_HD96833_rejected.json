@@ -1,0 +1,20 @@
+{
+  "target": "HD 96833",
+  "tic": 157847644,
+  "status": "ok",
+  "best_period_d": 15.820000000000013,
+  "max_power": 52455.98028702115,
+  "duration_h": 6.0,
+  "approx_depth": 0.0005611863013668117,
+  "n_points": 34067,
+  "n_sectors": 2,
+  "toi_free": true,
+  "gates": {
+    "power_gt_1000": true,
+    "depth_0p0005_to_0p02": true,
+    "duration_1_to_6h": true,
+    "multi_sector": true,
+    "not_14d_systematic": true
+  },
+  "is_candidate": true
+}

@@ -1,0 +1,142 @@
+{
+ "tid": 10837041,
+ "status": "ok",
+ "n_sectors": 3,
+ "n_points_binned": 10582,
+ "known": [
+  {
+   "toi": "2411.01",
+   "P": 0.7827075,
+   "t0": 3987.464436000213,
+   "dur": 0.043348775,
+   "sigP": 7e-07,
+   "sigT0": 0.001181
+  },
+  {
+   "toi": "2411.02",
+   "P": 13.0512115,
+   "t0": 3968.5037989998236,
+   "dur": 0.1160743125,
+   "sigP": 2.96e-05,
+   "sigT0": 0.002732
+  },
+  {
+   "toi": "2411.03",
+   "P": 19.8889892,
+   "t0": 3972.243371000048,
+   "dur": 0.13938579583333333,
+   "sigP": 3.08e-05,
+   "sigT0": 0.002417
+  }
+ ],
+ "signals": [
+  {
+   "period": 17.03629580445558,
+   "T0": 2124.4867983757213,
+   "duration_d": 0.1277529509130818,
+   "depth": 0.0006995731281417283,
+   "sde": 11.481722008720968,
+   "snr": 8.358074019832909,
+   "odd_even_mismatch": 2.190654049628929,
+   "distinct_transits": 5,
+   "rp_rs": 0.02401710563863028,
+   "R_star": 0.727642,
+   "known_relation": null,
+   "secondary_depth": -1.990481011682199e-05,
+   "half_depths": [
+    0.0003117221909737511,
+    0.0006080294712673684
+   ],
+   "secondary_sigma": -0.3964307900227591,
+   "halves_sigma": 1.8529771534612467,
+   "mask_adjacent_frac": 0.18604651162790697,
+   "cuts": {
+    "sde_ge_9": true,
+    "snr_ge_71": true,
+    "transits_ge_3": true,
+    "odd_even_lt_3": true,
+    "depth_ge_300ppm": true,
+    "rp_lt_15re": "True",
+    "not_known_relation": true,
+    "secondary_ok": true,
+    "halves_consistent": true,
+    "fold_depth_consistent": true,
+    "mask_adjacency_lt_30pct": true
+   },
+   "pass": true
+  },
+  {
+   "period": 20.666371271907533,
+   "T0": 2125.158085107824,
+   "duration_d": 0.14001810253005564,
+   "depth": 0.00046402162891712173,
+   "sde": 9.010476413624508,
+   "snr": 4.873869606596436,
+   "odd_even_mismatch": 1.0204782733058932,
+   "distinct_transits": 6,
+   "rp_rs": 0.01956019684026205,
+   "R_star": 0.727642,
+   "known_relation": null,
+   "secondary_depth": 0.00011125584448334891,
+   "half_depths": [
+    9.443307692047487e-05,
+    0.00024262864009561014
+   ],
+   "secondary_sigma": 1.1471498881796627,
+   "halves_sigma": 1.2084290812231022,
+   "mask_adjacent_frac": 0.19626168224299065,
+   "cuts": {
+    "sde_ge_9": true,
+    "snr_ge_71": false,
+    "transits_ge_3": true,
+    "odd_even_lt_3": true,
+    "depth_ge_300ppm": true,
+    "rp_lt_15re": "True",
+    "not_known_relation": true,
+    "secondary_ok": true,
+    "halves_consistent": true,
+    "fold_depth_consistent": false,
+    "mask_adjacency_lt_30pct": true
+   },
+   "pass": false
+  },
+  {
+   "period": 11.37924419366017,
+   "T0": 2115.9357880193597,
+   "duration_d": 0.15049256064925975,
+   "depth": 0.00032590601364435035,
+   "sde": 9.140889338278132,
+   "snr": 5.044213070442867,
+   "odd_even_mismatch": 1.0780591698307394,
+   "distinct_transits": 8,
+   "rp_rs": 0.016392692633718082,
+   "R_star": 0.727642,
+   "known_relation": null,
+   "secondary_depth": 0.00014118954597075462,
+   "half_depths": [
+    0.0003349194937225519,
+    0.0002729740364437738
+   ],
+   "secondary_sigma": 2.5548502102811805,
+   "halves_sigma": 0.4180533538954075,
+   "mask_adjacent_frac": 0.20618556701030927,
+   "cuts": {
+    "sde_ge_9": true,
+    "snr_ge_71": false,
+    "transits_ge_3": true,
+    "odd_even_lt_3": true,
+    "depth_ge_300ppm": true,
+    "rp_lt_15re": "True",
+    "not_known_relation": true,
+    "secondary_ok": true,
+    "halves_consistent": true,
+    "fold_depth_consistent": true,
+    "mask_adjacency_lt_30pct": true
+   },
+   "pass": false
+  }
+ ],
+ "recovered_toi": null,
+ "is_candidate": true,
+ "verdict": "REJECTED narrow spike fold depth ~195-300ppm vs claimed, adjacent positive ringing, artifact"
+}

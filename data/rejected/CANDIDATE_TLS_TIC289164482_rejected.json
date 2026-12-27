@@ -1,0 +1,139 @@
+{
+  "tid": 289164482,
+  "status": "ok",
+  "n_sectors": 8,
+  "n_points_binned": 8667,
+  "known": [
+    {
+      "toi": "2274.01",
+      "P": 2.6796164,
+      "t0": 1685.3672589999624,
+      "dur": 0.03762061666666667,
+      "sigP": 7.2e-06,
+      "sigT0": 0.00063
+    },
+    {
+      "toi": "2274.02",
+      "P": 1.1188024,
+      "t0": 3337.8730350001715,
+      "dur": 0.046625,
+      "sigP": 2.9e-06,
+      "sigT0": 0.002678
+    }
+  ],
+  "signals": [
+    {
+      "period": 17.89160384906548,
+      "T0": 1699.9530831952243,
+      "duration_d": 0.20940505818791402,
+      "depth": 0.0007775831679132095,
+      "sde": 17.610880073613647,
+      "snr": 11.38802465558419,
+      "odd_even_mismatch": 0.5797068520101983,
+      "distinct_transits": 9,
+      "rp_rs": 0.025656384606515828,
+      "R_star": 0.63072,
+      "known_relation": null,
+      "secondary_depth": 0.0002449621977547167,
+      "half_depths": [
+        0.0008943533159954109,
+        0.0003101090015957819
+      ],
+      "secondary_sigma": 4.885540552938906,
+      "halves_sigma": 3.4340666198423713,
+      "shoulder_depth": 6.966345007919372e-05,
+      "mask_adjacent_frac": 0.13592233009708737,
+      "cuts": {
+        "sde_ge_9": true,
+        "snr_ge_71": true,
+        "transits_ge_3": true,
+        "odd_even_lt_3": true,
+        "depth_ge_300ppm": true,
+        "rp_lt_15re": "True",
+        "not_known_relation": true,
+        "secondary_ok": false,
+        "halves_consistent": false,
+        "fold_depth_consistent": true,
+        "shoulder_ok": true,
+        "mask_adjacency_lt_30pct": true
+      },
+      "pass": false
+    },
+    {
+      "period": 5.726961191451585,
+      "T0": 1684.0044078180038,
+      "duration_d": 0.15745484787648623,
+      "depth": 0.00039879521096097825,
+      "sde": 12.83334891616098,
+      "snr": 9.301124212485684,
+      "odd_even_mismatch": 1.167436755427839,
+      "distinct_transits": 36,
+      "rp_rs": 0.018373715989210424,
+      "R_star": 0.63072,
+      "known_relation": null,
+      "secondary_depth": 1.2032597278111012e-05,
+      "half_depths": [
+        0.00026196716831006217,
+        0.0003321197653469721
+      ],
+      "secondary_sigma": 0.36639520905166384,
+      "halves_sigma": 0.7717256088100614,
+      "shoulder_depth": -1.8991393474943052e-05,
+      "mask_adjacent_frac": 0.175,
+      "cuts": {
+        "sde_ge_9": true,
+        "snr_ge_71": true,
+        "transits_ge_3": true,
+        "odd_even_lt_3": true,
+        "depth_ge_300ppm": true,
+        "rp_lt_15re": "True",
+        "not_known_relation": true,
+        "secondary_ok": true,
+        "halves_consistent": true,
+        "fold_depth_consistent": true,
+        "shoulder_ok": true,
+        "mask_adjacency_lt_30pct": true
+      },
+      "pass": true
+    },
+    {
+      "period": 20.089719802644417,
+      "T0": 1685.4811770483723,
+      "duration_d": 0.21312965408453696,
+      "depth": 0.0006313311552053058,
+      "sde": 12.71283333353176,
+      "snr": 8.442730995056408,
+      "odd_even_mismatch": 1.0955658667831722,
+      "distinct_transits": 10,
+      "rp_rs": 0.023118020400828693,
+      "R_star": 0.63072,
+      "known_relation": null,
+      "secondary_depth": -0.00012655244672443722,
+      "half_depths": [
+        0.0005155550878226389,
+        0.00048330734206558645
+      ],
+      "secondary_sigma": -2.7327915379361496,
+      "halves_sigma": 0.2141649017353765,
+      "shoulder_depth": 0.00014430573764601107,
+      "mask_adjacent_frac": 0.1956521739130435,
+      "cuts": {
+        "sde_ge_9": true,
+        "snr_ge_71": true,
+        "transits_ge_3": true,
+        "odd_even_lt_3": true,
+        "depth_ge_300ppm": true,
+        "rp_lt_15re": "True",
+        "not_known_relation": true,
+        "secondary_ok": true,
+        "halves_consistent": true,
+        "fold_depth_consistent": true,
+        "shoulder_ok": true,
+        "mask_adjacency_lt_30pct": true
+      },
+      "pass": true
+    }
+  ],
+  "recovered_toi": null,
+  "is_candidate": true
+}

@@ -1,0 +1,105 @@
+{
+  "tid": 427320001,
+  "status": "ok",
+  "n_sectors": 7,
+  "n_points_binned": 7296,
+  "known": [
+    {
+      "toi": "2112.01",
+      "P": 14.0108421,
+      "t0": 2729.8161909999326,
+      "dur": 0.2496037375,
+      "sigP": 2.45e-05,
+      "sigT0": 0.000969
+    },
+    {
+      "toi": "2112.02",
+      "P": 155.823792,
+      "t0": 2724.9813230000436,
+      "dur": 0.45039537916666667,
+      "sigP": 0.0012883,
+      "sigT0": 0.000933
+    },
+    {
+      "toi": "2112.03",
+      "P": 28.3716184,
+      "t0": 2723.185546999797,
+      "dur": 0.34689084583333335,
+      "sigP": 0.0001981,
+      "sigT0": 0.004679
+    }
+  ],
+  "signals": [
+    {
+      "period": 1.4497794310740173,
+      "T0": 2719.0327019583633,
+      "duration_d": 0.15509207993787386,
+      "depth": 0.0003846481808790214,
+      "sde": 22.556982402672016,
+      "snr": 28.520154175641398,
+      "odd_even_mismatch": 1.0445241978869195,
+      "distinct_transits": 105,
+      "rp_rs": 0.018269955680400546,
+      "R_star": 1.58046,
+      "known_relation": null,
+      "cuts": {
+        "sde_ge_9": true,
+        "snr_ge_71": true,
+        "transits_ge_3": true,
+        "odd_even_lt_3": true,
+        "depth_ge_300ppm": true,
+        "rp_lt_15re": "True",
+        "not_known_relation": true
+      },
+      "pass": true
+    },
+    {
+      "period": 1.4556311263308284,
+      "T0": 2719.083728666228,
+      "duration_d": 0.15583061365186374,
+      "depth": 0.0003900344057100602,
+      "sde": 29.506967729253084,
+      "snr": 29.138988942697654,
+      "odd_even_mismatch": 0.2894457438763017,
+      "distinct_transits": 97,
+      "rp_rs": 0.018397427991481898,
+      "R_star": 1.58046,
+      "known_relation": null,
+      "cuts": {
+        "sde_ge_9": true,
+        "snr_ge_71": true,
+        "transits_ge_3": true,
+        "odd_even_lt_3": true,
+        "depth_ge_300ppm": true,
+        "rp_lt_15re": "True",
+        "not_known_relation": true
+      },
+      "pass": true
+    },
+    {
+      "period": 1.4496098702316662,
+      "T0": 2719.8079567981,
+      "duration_d": 0.15507814835063607,
+      "depth": 0.0001898050638653448,
+      "sde": 23.85493964501028,
+      "snr": 12.786222753770765,
+      "odd_even_mismatch": 0.9710666241018114,
+      "distinct_transits": 78,
+      "rp_rs": 0.012833926562226195,
+      "R_star": 1.58046,
+      "known_relation": null,
+      "cuts": {
+        "sde_ge_9": true,
+        "snr_ge_71": true,
+        "transits_ge_3": true,
+        "odd_even_lt_3": true,
+        "depth_ge_300ppm": false,
+        "rp_lt_15re": "True",
+        "not_known_relation": true
+      },
+      "pass": false
+    }
+  ],
+  "recovered_toi": null,
+  "is_candidate": true
+}

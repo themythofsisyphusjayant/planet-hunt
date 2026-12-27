@@ -1,0 +1,40 @@
+{
+  "target": "HD 27913",
+  "tic": 382341347,
+  "status": "ok (chunked)",
+  "best_period_d": 1.04,
+  "max_power": 50056.078033297235,
+  "duration_h": 6.0,
+  "approx_depth": 0.0077469973963671945,
+  "n_sectors": 4,
+  "n_chunks": 2,
+  "chunks_agreeing": 2,
+  "chunk_results": [
+    {
+      "chunk": 0,
+      "sectors": 3,
+      "best_period_d": 1.04,
+      "max_power": 50056.078033297235,
+      "duration_h": 6.0,
+      "approx_depth": 0.0077469973963671945
+    },
+    {
+      "chunk": 1,
+      "sectors": 1,
+      "best_period_d": 1.04,
+      "max_power": 25067.859191685486,
+      "duration_h": 6.0,
+      "approx_depth": 0.0075092784042776195
+    }
+  ],
+  "gates": {
+    "power_gt_1000": true,
+    "depth_0p0005_to_0p02": true,
+    "duration_1_to_6h": true,
+    "multi_sector": true,
+    "period_repeats_in_2_chunks": true,
+    "not_14d_systematic": true
+  },
+  "is_candidate": true,
+  "toi_free": true
+}

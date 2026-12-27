@@ -1,0 +1,140 @@
+{
+ "tid": 102840239,
+ "status": "ok",
+ "n_sectors": 5,
+ "n_points_binned": 5514,
+ "known": [
+  {
+   "toi": "815.01",
+   "P": 11.1972769,
+   "t0": 3026.624284000136,
+   "dur": 0.12754166666666666,
+   "sigP": 2.56e-05,
+   "sigT0": 0.00164
+  },
+  {
+   "toi": "815.02",
+   "P": 734.4987702,
+   "t0": 3023.1299129999243,
+   "dur": 0.105375,
+   "sigP": 8.04e-05,
+   "sigT0": 0.004363
+  }
+ ],
+ "signals": [
+  {
+   "period": 12.980578192969581,
+   "T0": 2294.8321727253183,
+   "duration_d": 0.20004817299800037,
+   "depth": 0.0003575336445200694,
+   "sde": 14.546239772792827,
+   "snr": 11.578619656187266,
+   "odd_even_mismatch": 1.8939616267965649,
+   "distinct_transits": 8,
+   "rp_rs": 0.017104497140129477,
+   "R_star": 0.759387,
+   "known_relation": null,
+   "secondary_depth": -2.9061314449796427e-05,
+   "half_depths": [
+    0.0004442593530158412,
+    0.00010839229170911402
+   ],
+   "secondary_sigma": -1.1105490199256267,
+   "halves_sigma": 3.6739765600257357,
+   "shoulder_depth": 2.6660512390863644e-05,
+   "mask_adjacent_frac": 0.03571428571428571,
+   "cuts": {
+    "sde_ge_9": true,
+    "snr_ge_71": true,
+    "transits_ge_3": true,
+    "odd_even_lt_3": true,
+    "depth_ge_300ppm": true,
+    "rp_lt_15re": "True",
+    "not_known_relation": true,
+    "secondary_ok": true,
+    "halves_consistent": false,
+    "fold_depth_consistent": true,
+    "shoulder_ok": true,
+    "mask_adjacency_lt_30pct": true
+   },
+   "pass": false
+  },
+  {
+   "period": 13.428323250129933,
+   "T0": 2286.4859932839768,
+   "duration_d": 0.14065428781644632,
+   "depth": 0.0003657786664450491,
+   "sde": 14.457193845278164,
+   "snr": 8.957385676367723,
+   "odd_even_mismatch": 0.6857983407545911,
+   "distinct_transits": 9,
+   "rp_rs": 0.017300594973609328,
+   "R_star": 0.759387,
+   "known_relation": null,
+   "secondary_depth": -5.5990764477487076e-05,
+   "half_depths": [
+    0.0003168311084748021,
+    0.00023846186078291254
+   ],
+   "secondary_sigma": -1.5773455287111764,
+   "halves_sigma": 0.9100210981469443,
+   "shoulder_depth": -4.7547620176668914e-06,
+   "mask_adjacent_frac": 0.03676470588235294,
+   "cuts": {
+    "sde_ge_9": true,
+    "snr_ge_71": true,
+    "transits_ge_3": true,
+    "odd_even_lt_3": true,
+    "depth_ge_300ppm": true,
+    "rp_lt_15re": "True",
+    "not_known_relation": true,
+    "secondary_ok": true,
+    "halves_consistent": true,
+    "fold_depth_consistent": true,
+    "shoulder_ok": true,
+    "mask_adjacency_lt_30pct": true
+   },
+   "pass": true
+  },
+  {
+   "period": 19.995476604032376,
+   "T0": 2294.90736824442,
+   "duration_d": 0.19105200956684576,
+   "depth": 0.0002753812626514751,
+   "sde": 10.565595874409016,
+   "snr": 6.020586659810508,
+   "odd_even_mismatch": 0.905647836727502,
+   "distinct_transits": 5,
+   "rp_rs": 0.015011325642327237,
+   "R_star": 0.759387,
+   "known_relation": null,
+   "secondary_depth": -6.83584222782585e-06,
+   "half_depths": [
+    0.00045399349764685404,
+    0.00014265195980278644
+   ],
+   "secondary_sigma": -0.23734486073130698,
+   "halves_sigma": 4.567722997114764,
+   "shoulder_depth": 4.677567554445261e-05,
+   "mask_adjacent_frac": 0.07692307692307693,
+   "cuts": {
+    "sde_ge_9": true,
+    "snr_ge_71": false,
+    "transits_ge_3": true,
+    "odd_even_lt_3": true,
+    "depth_ge_300ppm": false,
+    "rp_lt_15re": "True",
+    "not_known_relation": true,
+    "secondary_ok": true,
+    "halves_consistent": false,
+    "fold_depth_consistent": true,
+    "shoulder_ok": true,
+    "mask_adjacency_lt_30pct": true
+   },
+   "pass": false
+  }
+ ],
+ "recovered_toi": null,
+ "is_candidate": true,
+ "verdict": "REJECTED V spike halves 136 vs 316ppm orbit period"
+}

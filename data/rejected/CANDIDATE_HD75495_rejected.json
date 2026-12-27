@@ -1,0 +1,48 @@
+{
+  "target": "HD 75495",
+  "tic": 176607817,
+  "status": "ok (chunked)",
+  "best_period_d": 1.1500000000000001,
+  "max_power": 4257.010166538601,
+  "duration_h": 4.800000000000001,
+  "approx_depth": 0.0019835074838465694,
+  "n_sectors": 7,
+  "n_chunks": 3,
+  "chunks_agreeing": 2,
+  "chunk_results": [
+    {
+      "chunk": 0,
+      "sectors": 3,
+      "best_period_d": 2.2300000000000013,
+      "max_power": 3744.9048447759,
+      "duration_h": 4.800000000000001,
+      "approx_depth": 0.0019507602935339152
+    },
+    {
+      "chunk": 1,
+      "sectors": 3,
+      "best_period_d": 1.1500000000000001,
+      "max_power": 4257.010166538601,
+      "duration_h": 4.800000000000001,
+      "approx_depth": 0.0019835074838465694
+    },
+    {
+      "chunk": 2,
+      "sectors": 1,
+      "best_period_d": 1.1500000000000001,
+      "max_power": 4106.315757382949,
+      "duration_h": 4.800000000000001,
+      "approx_depth": 0.0020648527361718516
+    }
+  ],
+  "gates": {
+    "power_gt_1000": true,
+    "depth_0p0005_to_0p02": true,
+    "duration_1_to_6h": true,
+    "multi_sector": true,
+    "period_repeats_in_2_chunks": true,
+    "not_14d_systematic": true
+  },
+  "is_candidate": true,
+  "toi_free": true
+}

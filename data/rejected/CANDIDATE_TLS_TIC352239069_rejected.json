@@ -1,0 +1,139 @@
+{
+  "tid": 352239069,
+  "status": "ok",
+  "n_sectors": 28,
+  "n_points_binned": 26859,
+  "known": [
+    {
+      "toi": "1404.01",
+      "P": 6.8674054,
+      "t0": 2908.512546000071,
+      "dur": 0.14533333333333334,
+      "sigP": 3.27e-05,
+      "sigT0": 0.003201
+    },
+    {
+      "toi": "1404.02",
+      "P": 14.431887,
+      "t0": 2908.5229609999806,
+      "dur": 0.13604166666666667,
+      "sigP": 5.13e-05,
+      "sigT0": 0.002076
+    }
+  ],
+  "signals": [
+    {
+      "period": 3.483334299402315,
+      "T0": 1685.2166648689554,
+      "duration_d": 0.16709986852353484,
+      "depth": 0.0005241718064039613,
+      "sde": 18.997904769378426,
+      "snr": 20.687591432325874,
+      "odd_even_mismatch": 1.4667270978315146,
+      "distinct_transits": 170,
+      "rp_rs": 0.02116314248834196,
+      "R_star": 1.02659,
+      "known_relation": null,
+      "secondary_depth": 0.0005214587392444736,
+      "half_depths": [
+        0.0008699916954127973,
+        0.0005318771414380974
+      ],
+      "secondary_sigma": 24.975451453671553,
+      "halves_sigma": 6.092324929378799,
+      "shoulder_depth": -0.0004512091309570865,
+      "mask_adjacent_frac": 0.1,
+      "cuts": {
+        "sde_ge_9": true,
+        "snr_ge_71": true,
+        "transits_ge_3": true,
+        "odd_even_lt_3": true,
+        "depth_ge_300ppm": true,
+        "rp_lt_15re": "True",
+        "not_known_relation": true,
+        "secondary_ok": false,
+        "halves_consistent": false,
+        "fold_depth_consistent": true,
+        "shoulder_ok": true,
+        "mask_adjacency_lt_30pct": true
+      },
+      "pass": false
+    },
+    {
+      "period": 1.7416291403368318,
+      "T0": 1683.5860537950596,
+      "duration_d": 0.12221787259719845,
+      "depth": 0.0004198393657307564,
+      "sde": 19.42880228794364,
+      "snr": 15.839602212744792,
+      "odd_even_mismatch": 0.1963628624602328,
+      "distinct_transits": 285,
+      "rp_rs": 0.01894021504758182,
+      "R_star": 1.02659,
+      "known_relation": null,
+      "secondary_depth": -0.0003628483266787663,
+      "half_depths": [
+        0.00045529222423201787,
+        0.00030580116062961515
+      ],
+      "secondary_sigma": -19.578688084366387,
+      "halves_sigma": 3.6235752285448366,
+      "shoulder_depth": -0.0002432393420632728,
+      "mask_adjacent_frac": 0.085,
+      "cuts": {
+        "sde_ge_9": true,
+        "snr_ge_71": true,
+        "transits_ge_3": true,
+        "odd_even_lt_3": true,
+        "depth_ge_300ppm": true,
+        "rp_lt_15re": "True",
+        "not_known_relation": true,
+        "secondary_ok": true,
+        "halves_consistent": false,
+        "fold_depth_consistent": true,
+        "shoulder_ok": true,
+        "mask_adjacency_lt_30pct": true
+      },
+      "pass": false
+    },
+    {
+      "period": 1.7388278999847033,
+      "T0": 1685.0693184537517,
+      "duration_d": 0.12211047552110249,
+      "depth": 0.0003864680656219255,
+      "sde": 17.348765540309525,
+      "snr": 17.349176771730047,
+      "odd_even_mismatch": 1.1939584310442788,
+      "distinct_transits": 314,
+      "rp_rs": 0.018171891444498954,
+      "R_star": 1.02659,
+      "known_relation": null,
+      "secondary_depth": -0.00035923131749004966,
+      "half_depths": [
+        0.0003194801709348605,
+        0.00036122107126945746
+      ],
+      "secondary_sigma": -18.117546904587588,
+      "halves_sigma": 0.8924464201695019,
+      "shoulder_depth": -0.00026672293954244086,
+      "mask_adjacent_frac": 0.075,
+      "cuts": {
+        "sde_ge_9": true,
+        "snr_ge_71": true,
+        "transits_ge_3": true,
+        "odd_even_lt_3": true,
+        "depth_ge_300ppm": true,
+        "rp_lt_15re": "True",
+        "not_known_relation": true,
+        "secondary_ok": true,
+        "halves_consistent": true,
+        "fold_depth_consistent": true,
+        "shoulder_ok": true,
+        "mask_adjacency_lt_30pct": true
+      },
+      "pass": true
+    }
+  ],
+  "recovered_toi": null,
+  "is_candidate": true
+}

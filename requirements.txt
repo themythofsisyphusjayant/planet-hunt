@@ -1,0 +1,7 @@
+lightkurve
+transitleastsquares
+wotan
+astropy
+numpy
+pandas
+matplotlib

@@ -1,0 +1,20 @@
+{
+  "target": "HD 14690",
+  "tic": 427544016,
+  "status": "ok",
+  "best_period_d": 1.07,
+  "max_power": 255905.67297012138,
+  "duration_h": 1.2000000000000002,
+  "approx_depth": 0.00599622177583603,
+  "n_points": 32560,
+  "n_sectors": 2,
+  "toi_free": true,
+  "gates": {
+    "power_gt_1000": true,
+    "depth_0p0005_to_0p02": true,
+    "duration_1_to_6h": true,
+    "multi_sector": true,
+    "not_14d_systematic": true
+  },
+  "is_candidate": true
+}

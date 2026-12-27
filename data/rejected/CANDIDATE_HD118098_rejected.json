@@ -1,0 +1,20 @@
+{
+  "target": "HD 118098",
+  "tic": 130726180,
+  "status": "ok",
+  "best_period_d": 14.830000000000013,
+  "max_power": 2119.706442899971,
+  "duration_h": 1.2000000000000002,
+  "approx_depth": 0.0007482604697619522,
+  "n_points": 162818,
+  "n_sectors": 5,
+  "toi_free": true,
+  "gates": {
+    "power_gt_1000": true,
+    "depth_0p0005_to_0p02": true,
+    "duration_1_to_6h": true,
+    "multi_sector": true,
+    "not_14d_systematic": true
+  },
+  "is_candidate": true
+}

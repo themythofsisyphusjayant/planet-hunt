@@ -1,0 +1,20 @@
+{
+  "target": "HD 7345",
+  "tic": 376904847,
+  "status": "ok",
+  "best_period_d": 19.700000000000017,
+  "max_power": 12376.380513868975,
+  "duration_h": 2.4000000000000004,
+  "approx_depth": 0.004018238583810008,
+  "n_points": 49299,
+  "n_sectors": 3,
+  "toi_free": true,
+  "gates": {
+    "power_gt_1000": true,
+    "depth_0p0005_to_0p02": true,
+    "duration_1_to_6h": true,
+    "multi_sector": true,
+    "not_14d_systematic": true
+  },
+  "is_candidate": true
+}

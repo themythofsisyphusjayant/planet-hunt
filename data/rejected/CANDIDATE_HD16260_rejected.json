@@ -1,0 +1,20 @@
+{
+  "target": "HD 16260",
+  "tic": 279057510,
+  "status": "ok",
+  "best_period_d": 1.8900000000000008,
+  "max_power": 4679.064056946295,
+  "duration_h": 1.2000000000000002,
+  "approx_depth": 0.006140854940122398,
+  "n_points": 51840,
+  "n_sectors": 3,
+  "toi_free": true,
+  "gates": {
+    "power_gt_1000": true,
+    "depth_0p0005_to_0p02": true,
+    "duration_1_to_6h": true,
+    "multi_sector": true,
+    "not_14d_systematic": true
+  },
+  "is_candidate": true
+}

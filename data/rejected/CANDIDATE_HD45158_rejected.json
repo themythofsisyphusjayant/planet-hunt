@@ -1,0 +1,20 @@
+{
+  "target": "HD 45158",
+  "tic": 237405448,
+  "status": "ok",
+  "best_period_d": 14.390000000000011,
+  "max_power": 2827.925020625451,
+  "duration_h": 4.800000000000001,
+  "approx_depth": 0.0012809732587781841,
+  "n_points": 54839,
+  "n_sectors": 2,
+  "toi_free": true,
+  "gates": {
+    "power_gt_1000": true,
+    "depth_0p0005_to_0p02": true,
+    "duration_1_to_6h": true,
+    "multi_sector": true,
+    "not_14d_systematic": true
+  },
+  "is_candidate": true
+}

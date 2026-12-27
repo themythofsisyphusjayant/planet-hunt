@@ -1,0 +1,20 @@
+{
+  "target": "HD 7138",
+  "tic": 186337556,
+  "status": "ok",
+  "best_period_d": 1.08,
+  "max_power": 4473.502127530218,
+  "duration_h": 3.5999999999999996,
+  "approx_depth": 0.0013968830958009937,
+  "n_points": 34549,
+  "n_sectors": 2,
+  "toi_free": true,
+  "gates": {
+    "power_gt_1000": true,
+    "depth_0p0005_to_0p02": true,
+    "duration_1_to_6h": true,
+    "multi_sector": true,
+    "not_14d_systematic": true
+  },
+  "is_candidate": true
+}

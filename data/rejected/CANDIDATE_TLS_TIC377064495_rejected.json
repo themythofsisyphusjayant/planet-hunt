@@ -1,0 +1,126 @@
+{
+  "tid": 377064495,
+  "status": "ok",
+  "n_sectors": 5,
+  "n_points_binned": 11998,
+  "known": [
+    {
+      "toi": "561.01",
+      "P": 10.778833,
+      "t0": 3273.2316239997745,
+      "dur": 0.14233333333333334,
+      "sigP": 2.89e-05,
+      "sigT0": 0.002472
+    },
+    {
+      "toi": "561.02",
+      "P": 0.4465713,
+      "t0": 3285.4694590000436,
+      "dur": 0.044875,
+      "sigP": 6e-07,
+      "sigT0": 0.001603
+    },
+    {
+      "toi": "561.03",
+      "P": 25.7122157,
+      "t0": 1521.8998139998876,
+      "dur": 0.24879261666666666,
+      "sigP": 0.0022761,
+      "sigT0": 0.01773
+    }
+  ],
+  "signals": [
+    {
+      "period": 22.792686175737163,
+      "T0": 1538.1987081074979,
+      "duration_d": 0.17396457223819617,
+      "depth": 0.0004704050032036111,
+      "sde": 26.859611571063596,
+      "snr": 8.768260191024844,
+      "odd_even_mismatch": 2.3450829982787926,
+      "distinct_transits": 3,
+      "rp_rs": 0.019810377434299076,
+      "R_star": 0.840576,
+      "known_relation": null,
+      "secondary_depth": 4.191313042833933e-05,
+      "half_depths": [
+        0.00047684688507110273,
+        0.0004184995496598898
+      ],
+      "cuts": {
+        "sde_ge_9": true,
+        "snr_ge_71": true,
+        "transits_ge_3": true,
+        "odd_even_lt_3": true,
+        "depth_ge_300ppm": true,
+        "rp_lt_15re": "True",
+        "not_known_relation": true,
+        "secondary_lt_30pct": true,
+        "halves_consistent": true
+      },
+      "pass": true
+    },
+    {
+      "period": 8.88729055166883,
+      "T0": 1526.708361245547,
+      "duration_d": 0.15952197388744466,
+      "depth": 0.00014576309329272785,
+      "sde": 9.768976069138803,
+      "snr": 4.450274502785988,
+      "odd_even_mismatch": 0.38686222681205407,
+      "distinct_transits": 11,
+      "rp_rs": 0.011027589008901023,
+      "R_star": 0.840576,
+      "known_relation": null,
+      "secondary_depth": 6.872610091468445e-06,
+      "half_depths": [
+        7.683498495636432e-05,
+        0.0001374425281035485
+      ],
+      "cuts": {
+        "sde_ge_9": true,
+        "snr_ge_71": false,
+        "transits_ge_3": true,
+        "odd_even_lt_3": true,
+        "depth_ge_300ppm": false,
+        "rp_lt_15re": "True",
+        "not_known_relation": true,
+        "secondary_lt_30pct": true,
+        "halves_consistent": true
+      },
+      "pass": false
+    },
+    {
+      "period": 13.833462533579333,
+      "T0": 1520.0155072994214,
+      "duration_d": 0.12661869500864723,
+      "depth": 0.00020635289271986323,
+      "sde": 9.375814083963723,
+      "snr": 4.286367424656839,
+      "odd_even_mismatch": 0.02417721200880495,
+      "distinct_transits": 8,
+      "rp_rs": 0.013120852837422698,
+      "R_star": 0.840576,
+      "known_relation": null,
+      "secondary_depth": 4.3360015281601605e-05,
+      "half_depths": [
+        0.00010667832236510577,
+        0.00019317294364973314
+      ],
+      "cuts": {
+        "sde_ge_9": true,
+        "snr_ge_71": false,
+        "transits_ge_3": true,
+        "odd_even_lt_3": true,
+        "depth_ge_300ppm": false,
+        "rp_lt_15re": "True",
+        "not_known_relation": true,
+        "secondary_lt_30pct": true,
+        "halves_consistent": true
+      },
+      "pass": false
+    }
+  ],
+  "recovered_toi": null,
+  "is_candidate": true
+}

@@ -1,0 +1,20 @@
+{
+  "target": "HD 8943",
+  "tic": 248959865,
+  "status": "ok",
+  "best_period_d": 1.3500000000000003,
+  "max_power": 3251.637772517431,
+  "duration_h": 1.2000000000000002,
+  "approx_depth": 0.005239974117180246,
+  "n_points": 30992,
+  "n_sectors": 2,
+  "toi_free": true,
+  "gates": {
+    "power_gt_1000": true,
+    "depth_0p0005_to_0p02": true,
+    "duration_1_to_6h": true,
+    "multi_sector": true,
+    "not_14d_systematic": true
+  },
+  "is_candidate": true
+}

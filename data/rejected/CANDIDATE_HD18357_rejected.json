@@ -1,0 +1,20 @@
+{
+  "target": "HD 18357",
+  "tic": 257963136,
+  "status": "ok",
+  "best_period_d": 10.580000000000009,
+  "max_power": 1743.5384187602858,
+  "duration_h": 4.800000000000001,
+  "approx_depth": 0.0006965023692752093,
+  "n_points": 49041,
+  "n_sectors": 3,
+  "toi_free": true,
+  "gates": {
+    "power_gt_1000": true,
+    "depth_0p0005_to_0p02": true,
+    "duration_1_to_6h": true,
+    "multi_sector": true,
+    "not_14d_systematic": true
+  },
+  "is_candidate": true
+}

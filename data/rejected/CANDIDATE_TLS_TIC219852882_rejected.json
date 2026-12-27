@@ -1,0 +1,139 @@
+{
+  "tid": 219852882,
+  "status": "ok",
+  "n_sectors": 41,
+  "n_points_binned": 41244,
+  "known": [
+    {
+      "toi": "1346.01",
+      "P": 5.5025577,
+      "t0": 2766.224944999907,
+      "dur": 0.1321292,
+      "sigP": 1.52e-05,
+      "sigT0": 0.002301
+    },
+    {
+      "toi": "1346.02",
+      "P": 1.7622537,
+      "t0": 2741.8871129998006,
+      "dur": 0.036582129166666665,
+      "sigP": 4.6e-06,
+      "sigT0": 0.00152
+    }
+  ],
+  "signals": [
+    {
+      "period": 23.67550521136728,
+      "T0": 1704.8258000699277,
+      "duration_d": 0.28526374690178435,
+      "depth": 0.0007055040157373238,
+      "sde": 17.063767614473335,
+      "snr": 18.557251489755213,
+      "odd_even_mismatch": 3.731797191479447,
+      "distinct_transits": 38,
+      "rp_rs": 0.024027113386289035,
+      "R_star": 0.784109,
+      "known_relation": null,
+      "secondary_depth": -1.18024668216421e-06,
+      "half_depths": [
+        0.0002024266606984737,
+        0.00021488367830779787
+      ],
+      "secondary_sigma": -0.03379992911304141,
+      "halves_sigma": 0.04725848395803684,
+      "shoulder_depth": 5.944462635576464e-05,
+      "mask_adjacent_frac": 0.12048192771084337,
+      "cuts": {
+        "sde_ge_9": true,
+        "snr_ge_71": true,
+        "transits_ge_3": true,
+        "odd_even_lt_3": false,
+        "depth_ge_300ppm": true,
+        "rp_lt_15re": "True",
+        "not_known_relation": true,
+        "secondary_ok": true,
+        "halves_consistent": true,
+        "fold_depth_consistent": false,
+        "shoulder_ok": true,
+        "mask_adjacency_lt_30pct": true
+      },
+      "pass": false
+    },
+    {
+      "period": 24.06161524849192,
+      "T0": 1685.3066479377114,
+      "duration_d": 0.23575516272874736,
+      "depth": 0.0004086915189801532,
+      "sde": 15.238339374731314,
+      "snr": 8.993702374445423,
+      "odd_even_mismatch": 1.5513605477348718,
+      "distinct_transits": 44,
+      "rp_rs": 0.01828730320348364,
+      "R_star": 0.784109,
+      "known_relation": null,
+      "secondary_depth": -1.627258848402313e-05,
+      "half_depths": [
+        0.000229738862902229,
+        0.0002611710852183924
+      ],
+      "secondary_sigma": -0.49864900544633545,
+      "halves_sigma": 0.37962069318693437,
+      "shoulder_depth": -3.96800625922511e-05,
+      "mask_adjacent_frac": 0.14457831325301204,
+      "cuts": {
+        "sde_ge_9": true,
+        "snr_ge_71": true,
+        "transits_ge_3": true,
+        "odd_even_lt_3": true,
+        "depth_ge_300ppm": true,
+        "rp_lt_15re": "True",
+        "not_known_relation": true,
+        "secondary_ok": true,
+        "halves_consistent": true,
+        "fold_depth_consistent": true,
+        "shoulder_ok": true,
+        "mask_adjacency_lt_30pct": true
+      },
+      "pass": true
+    },
+    {
+      "period": 20.935046428198408,
+      "T0": 1694.8356916818452,
+      "duration_d": 0.15475248927585927,
+      "depth": 0.0003963842537527684,
+      "sde": 12.064149615554193,
+      "snr": 8.480521776489553,
+      "odd_even_mismatch": 0.8521787639734275,
+      "distinct_transits": 41,
+      "rp_rs": 0.0180098480960185,
+      "R_star": 0.784109,
+      "known_relation": null,
+      "secondary_depth": -3.06017979980755e-05,
+      "half_depths": [
+        0.0002084365755147255,
+        0.00019139503488929677
+      ],
+      "secondary_sigma": -0.9729984681151356,
+      "halves_sigma": 0.20121811325527209,
+      "shoulder_depth": 8.711249213555483e-05,
+      "mask_adjacent_frac": 0.12631578947368421,
+      "cuts": {
+        "sde_ge_9": true,
+        "snr_ge_71": true,
+        "transits_ge_3": true,
+        "odd_even_lt_3": true,
+        "depth_ge_300ppm": true,
+        "rp_lt_15re": "True",
+        "not_known_relation": true,
+        "secondary_ok": true,
+        "halves_consistent": true,
+        "fold_depth_consistent": true,
+        "shoulder_ok": false,
+        "mask_adjacency_lt_30pct": true
+      },
+      "pass": false
+    }
+  ],
+  "recovered_toi": null,
+  "is_candidate": true
+}

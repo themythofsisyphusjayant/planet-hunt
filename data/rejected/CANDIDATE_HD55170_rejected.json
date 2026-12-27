@@ -1,0 +1,20 @@
+{
+  "target": "HD 55170",
+  "tic": 99081747,
+  "status": "ok",
+  "best_period_d": 4.410000000000003,
+  "max_power": 1211.8384463731772,
+  "duration_h": 3.5999999999999996,
+  "approx_depth": 0.0011576605503572646,
+  "n_points": 34778,
+  "n_sectors": 2,
+  "toi_free": true,
+  "gates": {
+    "power_gt_1000": true,
+    "depth_0p0005_to_0p02": true,
+    "duration_1_to_6h": true,
+    "multi_sector": true,
+    "not_14d_systematic": true
+  },
+  "is_candidate": true
+}

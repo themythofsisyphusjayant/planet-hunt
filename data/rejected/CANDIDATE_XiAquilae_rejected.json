@@ -1,0 +1,20 @@
+{
+  "target": "Xi Aquilae",
+  "tic": 375464367,
+  "status": "ok",
+  "best_period_d": 10.300000000000008,
+  "max_power": 12696.547418119224,
+  "duration_h": 3.5999999999999996,
+  "approx_depth": 0.0007690942626926711,
+  "n_points": 30392,
+  "n_sectors": 2,
+  "toi_free": true,
+  "gates": {
+    "power_gt_1000": true,
+    "depth_0p0005_to_0p02": true,
+    "duration_1_to_6h": true,
+    "multi_sector": true,
+    "not_14d_systematic": true
+  },
+  "is_candidate": true
+}

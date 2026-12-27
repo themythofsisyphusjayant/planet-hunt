@@ -1,0 +1,139 @@
+{
+  "tid": 354944123,
+  "status": "ok",
+  "n_sectors": 9,
+  "n_points_binned": 9096,
+  "known": [
+    {
+      "toi": "4342.01",
+      "P": 5.538329,
+      "t0": 1654.532426000107,
+      "dur": 0.09276620000000001,
+      "sigP": 3.8e-05,
+      "sigT0": 0.001555
+    },
+    {
+      "toi": "4342.02",
+      "P": 10.6886084,
+      "t0": 1659.3480230001733,
+      "dur": 0.11113435416666667,
+      "sigP": 0.0001147,
+      "sigT0": 0.00245
+    }
+  ],
+  "signals": [
+    {
+      "period": 18.908110153607108,
+      "T0": 1656.631662830194,
+      "duration_d": 0.1084122535636034,
+      "depth": 0.000808711469166834,
+      "sde": 16.901046507457863,
+      "snr": 9.670745171720046,
+      "odd_even_mismatch": 1.6148680247642488,
+      "distinct_transits": 9,
+      "rp_rs": 0.02616488516502026,
+      "R_star": 0.598175,
+      "known_relation": null,
+      "secondary_depth": 4.224539514297021e-05,
+      "half_depths": [
+        0.0006622017863406882,
+        0.0004290689971409023
+      ],
+      "secondary_sigma": 0.7531582123712485,
+      "halves_sigma": 1.4101285128280654,
+      "shoulder_depth": 0.00018282906655975317,
+      "mask_adjacent_frac": 0.04477611940298507,
+      "cuts": {
+        "sde_ge_9": true,
+        "snr_ge_71": true,
+        "transits_ge_3": true,
+        "odd_even_lt_3": true,
+        "depth_ge_300ppm": true,
+        "rp_lt_15re": "True",
+        "not_known_relation": true,
+        "secondary_ok": true,
+        "halves_consistent": true,
+        "fold_depth_consistent": true,
+        "shoulder_ok": true,
+        "mask_adjacency_lt_30pct": true
+      },
+      "pass": true
+    },
+    {
+      "period": 16.653615337315085,
+      "T0": 1662.818407862595,
+      "duration_d": 0.2268508389238299,
+      "depth": 0.0005632641358935819,
+      "sde": 15.731782853165543,
+      "snr": 9.713832687364818,
+      "odd_even_mismatch": 0.7586829846796972,
+      "distinct_transits": 13,
+      "rp_rs": 0.021836251200815435,
+      "R_star": 0.598175,
+      "known_relation": null,
+      "secondary_depth": 3.3205739926600586e-06,
+      "half_depths": [
+        0.0003571677637745907,
+        0.00026283638997448566
+      ],
+      "secondary_sigma": 0.05507203644992298,
+      "halves_sigma": 0.6572605674750921,
+      "shoulder_depth": 0.00012815422306089452,
+      "mask_adjacent_frac": 0.07947019867549669,
+      "cuts": {
+        "sde_ge_9": true,
+        "snr_ge_71": true,
+        "transits_ge_3": true,
+        "odd_even_lt_3": true,
+        "depth_ge_300ppm": true,
+        "rp_lt_15re": "True",
+        "not_known_relation": true,
+        "secondary_ok": true,
+        "halves_consistent": true,
+        "fold_depth_consistent": true,
+        "shoulder_ok": false,
+        "mask_adjacency_lt_30pct": true
+      },
+      "pass": false
+    },
+    {
+      "period": 1.9576992540634122,
+      "T0": 1655.0374472611209,
+      "duration_d": 0.05696361735244051,
+      "depth": 0.00032912049814937117,
+      "sde": 18.685270789792334,
+      "snr": 8.192074103094589,
+      "odd_even_mismatch": 0.7117681288950111,
+      "distinct_transits": 93,
+      "rp_rs": 0.016691658766183615,
+      "R_star": 0.598175,
+      "known_relation": null,
+      "secondary_depth": 3.7655208758091696e-05,
+      "half_depths": [
+        0.00040450346165776807,
+        0.0002813120253425394
+      ],
+      "secondary_sigma": 1.0656686587251198,
+      "halves_sigma": 1.5269468363460474,
+      "shoulder_depth": -4.3910180561157475e-05,
+      "mask_adjacent_frac": 0.08,
+      "cuts": {
+        "sde_ge_9": true,
+        "snr_ge_71": true,
+        "transits_ge_3": true,
+        "odd_even_lt_3": true,
+        "depth_ge_300ppm": true,
+        "rp_lt_15re": "True",
+        "not_known_relation": true,
+        "secondary_ok": true,
+        "halves_consistent": true,
+        "fold_depth_consistent": true,
+        "shoulder_ok": true,
+        "mask_adjacency_lt_30pct": true
+      },
+      "pass": true
+    }
+  ],
+  "recovered_toi": null,
+  "is_candidate": true
+}

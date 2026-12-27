@@ -1,0 +1,140 @@
+{
+ "tid": 368435330,
+ "status": "ok",
+ "n_sectors": 2,
+ "n_points_binned": 5457,
+ "known": [
+  {
+   "toi": "1797.01",
+   "P": 3.6451549,
+   "t0": 2631.90147599997,
+   "dur": 0.085625,
+   "sigP": 1.4e-05,
+   "sigT0": 0.001353
+  },
+  {
+   "toi": "1797.02",
+   "P": 1.0376109,
+   "t0": 2635.926283000037,
+   "dur": 0.06616666666666667,
+   "sigP": 8.2e-06,
+   "sigT0": 0.003001
+  }
+ ],
+ "signals": [
+  {
+   "period": 19.580618576667312,
+   "T0": 1901.5169295547455,
+   "duration_d": 0.15952159715036418,
+   "depth": 0.000706850944582782,
+   "sde": 13.477862109179283,
+   "snr": 14.816745178540705,
+   "odd_even_mismatch": 1.2083688953606446,
+   "distinct_transits": 3,
+   "rp_rs": 0.024472976651688034,
+   "R_star": 1.04904,
+   "known_relation": null,
+   "secondary_depth": -3.679656482447058e-05,
+   "half_depths": [
+    0.0004482795629643377,
+    0.0008193342692406347
+   ],
+   "secondary_sigma": -1.0454209743247729,
+   "halves_sigma": 3.235210504771225,
+   "shoulder_depth": 5.244812473570448e-05,
+   "mask_adjacent_frac": 0.23684210526315788,
+   "cuts": {
+    "sde_ge_9": true,
+    "snr_ge_71": true,
+    "transits_ge_3": true,
+    "odd_even_lt_3": true,
+    "depth_ge_300ppm": true,
+    "rp_lt_15re": "True",
+    "not_known_relation": true,
+    "secondary_ok": true,
+    "halves_consistent": false,
+    "fold_depth_consistent": true,
+    "shoulder_ok": true,
+    "mask_adjacency_lt_30pct": true
+   },
+   "pass": false
+  },
+  {
+   "period": 13.231659448279714,
+   "T0": 1908.5710548404682,
+   "duration_d": 0.14669606073947494,
+   "depth": 0.0004686764110258812,
+   "sde": 14.742494892363341,
+   "snr": 11.642105719137188,
+   "odd_even_mismatch": 1.3785653083364624,
+   "distinct_transits": 3,
+   "rp_rs": 0.01992780304839814,
+   "R_star": 1.04904,
+   "known_relation": null,
+   "secondary_depth": -4.086252945811886e-05,
+   "half_depths": [
+    0.00039932081068516645,
+    0.00045401408604761606
+   ],
+   "secondary_sigma": -1.2248434058230016,
+   "halves_sigma": 0.5777838282578377,
+   "shoulder_depth": -7.524216629051228e-05,
+   "mask_adjacent_frac": 0.2727272727272727,
+   "cuts": {
+    "sde_ge_9": true,
+    "snr_ge_71": true,
+    "transits_ge_3": true,
+    "odd_even_lt_3": true,
+    "depth_ge_300ppm": true,
+    "rp_lt_15re": "True",
+    "not_known_relation": true,
+    "secondary_ok": true,
+    "halves_consistent": true,
+    "fold_depth_consistent": true,
+    "shoulder_ok": true,
+    "mask_adjacency_lt_30pct": true
+   },
+   "pass": true
+  },
+  {
+   "period": 6.177448750050459,
+   "T0": 1900.4751487882556,
+   "duration_d": 0.13102334761342455,
+   "depth": 0.0002012772497894666,
+   "sde": 9.22470699040166,
+   "snr": 6.745160887068821,
+   "odd_even_mismatch": 0.7212482211302352,
+   "distinct_transits": 8,
+   "rp_rs": 0.013059309643600801,
+   "R_star": 1.04904,
+   "known_relation": null,
+   "secondary_depth": 4.228152411078767e-06,
+   "half_depths": [
+    0.00024270788285685185,
+    0.00010470660866024328
+   ],
+   "secondary_sigma": 0.2076152335665039,
+   "halves_sigma": 3.1510268755724007,
+   "shoulder_depth": -3.243241988371004e-05,
+   "mask_adjacent_frac": 0.275,
+   "cuts": {
+    "sde_ge_9": true,
+    "snr_ge_71": false,
+    "transits_ge_3": true,
+    "odd_even_lt_3": true,
+    "depth_ge_300ppm": false,
+    "rp_lt_15re": "True",
+    "not_known_relation": true,
+    "secondary_ok": true,
+    "halves_consistent": false,
+    "fold_depth_consistent": true,
+    "shoulder_ok": true,
+    "mask_adjacency_lt_30pct": true
+   },
+   "pass": false
+  }
+ ],
+ "recovered_toi": null,
+ "is_candidate": true,
+ "verdict": "REJECTED profile: sinusoid rotation / narrow V 3-transit orbit-period"
+}

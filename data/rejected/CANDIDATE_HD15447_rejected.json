@@ -1,0 +1,56 @@
+{
+  "target": "HD 15447",
+  "tic": 49593774,
+  "status": "ok (chunked)",
+  "best_period_d": 13.510000000000012,
+  "max_power": 4914.432871338562,
+  "duration_h": 3.5999999999999996,
+  "approx_depth": 0.0011393601795059993,
+  "n_sectors": 12,
+  "n_chunks": 4,
+  "chunks_agreeing": 2,
+  "chunk_results": [
+    {
+      "chunk": 0,
+      "sectors": 3,
+      "best_period_d": 16.260000000000012,
+      "max_power": 10.267753354732678,
+      "duration_h": 2.4000000000000004,
+      "approx_depth": 6.540422787992828e-05
+    },
+    {
+      "chunk": 1,
+      "sectors": 3,
+      "best_period_d": 13.52000000000001,
+      "max_power": 231.98187091981384,
+      "duration_h": 7.92,
+      "approx_depth": 0.00047789423420596666
+    },
+    {
+      "chunk": 2,
+      "sectors": 3,
+      "best_period_d": 19.650000000000016,
+      "max_power": 139.38619990657645,
+      "duration_h": 7.92,
+      "approx_depth": 0.0006058225955208885
+    },
+    {
+      "chunk": 3,
+      "sectors": 3,
+      "best_period_d": 13.510000000000012,
+      "max_power": 4914.432871338562,
+      "duration_h": 3.5999999999999996,
+      "approx_depth": 0.0011393601795059993
+    }
+  ],
+  "gates": {
+    "power_gt_1000": true,
+    "depth_0p0005_to_0p02": true,
+    "duration_1_to_6h": true,
+    "multi_sector": true,
+    "period_repeats_in_2_chunks": true,
+    "not_14d_systematic": true
+  },
+  "is_candidate": true,
+  "toi_free": true
+}

@@ -1,0 +1,148 @@
+{
+ "tid": 207425167,
+ "status": "ok",
+ "n_sectors": 16,
+ "n_points_binned": 14979,
+ "known": [
+  {
+   "toi": "1812.01",
+   "P": 1453.7663883,
+   "t0": 1924.59269199986,
+   "dur": 0.31330196666666665,
+   "sigP": 0.0016883,
+   "sigT0": 0.001136
+  },
+  {
+   "toi": "1812.02",
+   "P": 11.6098689,
+   "t0": 1902.4780239998363,
+   "dur": 0.17356934166666668,
+   "sigP": 7.73e-05,
+   "sigT0": 0.005306
+  },
+  {
+   "toi": "1812.03",
+   "P": 48.3290191,
+   "t0": 1909.515790999867,
+   "dur": 0.22343164166666665,
+   "sigP": 9.2e-05,
+   "sigT0": 0.002001
+  }
+ ],
+ "signals": [
+  {
+   "period": 11.601733548473247,
+   "T0": 1903.114805123879,
+   "duration_d": 0.1068791074356001,
+   "depth": 0.0008287166741005603,
+   "sde": 30.267454687325305,
+   "snr": 11.804256326932997,
+   "odd_even_mismatch": 0.8014496815298416,
+   "distinct_transits": 18,
+   "rp_rs": 0.026160956888194052,
+   "R_star": 0.738692,
+   "known_relation": "1:1 of TOI 1812.02",
+   "secondary_depth": -5.469921490774965e-05,
+   "half_depths": [
+    -5.905871727396317e-05,
+    0.0014133111949875543
+   ],
+   "secondary_sigma": -0.9340647572973649,
+   "halves_sigma": 9.900980386756448,
+   "shoulder_depth": 9.951085646009439e-05,
+   "mask_adjacent_frac": 0.44,
+   "cuts": {
+    "sde_ge_9": true,
+    "snr_ge_71": true,
+    "transits_ge_3": true,
+    "odd_even_lt_3": true,
+    "depth_ge_300ppm": true,
+    "rp_lt_15re": "True",
+    "not_known_relation": false,
+    "secondary_ok": true,
+    "halves_consistent": false,
+    "fold_depth_consistent": true,
+    "shoulder_ok": true,
+    "mask_adjacency_lt_30pct": false
+   },
+   "pass": false
+  },
+  {
+   "period": 15.794662709037127,
+   "T0": 1902.6587233866287,
+   "duration_d": 0.23472255179469326,
+   "depth": 0.000389525467443419,
+   "sde": 15.6661592733261,
+   "snr": 7.270127183311897,
+   "odd_even_mismatch": 0.4899098719510337,
+   "distinct_transits": 19,
+   "rp_rs": 0.017935707604891077,
+   "R_star": 0.738692,
+   "known_relation": null,
+   "secondary_depth": 8.093793329178034e-05,
+   "half_depths": [
+    0.0003571435953145796,
+    0.00029946069251063356
+   ],
+   "secondary_sigma": 1.8405143717300279,
+   "halves_sigma": 0.5982523450753272,
+   "shoulder_depth": 3.58720498905285e-05,
+   "mask_adjacent_frac": 0.06363636363636363,
+   "cuts": {
+    "sde_ge_9": true,
+    "snr_ge_71": true,
+    "transits_ge_3": true,
+    "odd_even_lt_3": true,
+    "depth_ge_300ppm": true,
+    "rp_lt_15re": "True",
+    "not_known_relation": true,
+    "secondary_ok": true,
+    "halves_consistent": true,
+    "fold_depth_consistent": true,
+    "shoulder_ok": true,
+    "mask_adjacency_lt_30pct": true
+   },
+   "pass": true
+  },
+  {
+   "period": 17.289997603118373,
+   "T0": 1915.004137305533,
+   "duration_d": 0.23472255179469328,
+   "depth": 0.00040599851437750356,
+   "sde": 10.744254438394787,
+   "snr": 6.71011655643588,
+   "odd_even_mismatch": 1.1166322893944844,
+   "distinct_transits": 22,
+   "rp_rs": 0.01831103145916858,
+   "R_star": 0.738692,
+   "known_relation": null,
+   "secondary_depth": 1.505803502344083e-05,
+   "half_depths": [
+    0.00019890515605480719,
+    0.0003613670088502552
+   ],
+   "secondary_sigma": 0.29755774920734407,
+   "halves_sigma": 1.4326279562607955,
+   "shoulder_depth": 9.133091268820337e-05,
+   "mask_adjacent_frac": 0.05,
+   "cuts": {
+    "sde_ge_9": true,
+    "snr_ge_71": false,
+    "transits_ge_3": true,
+    "odd_even_lt_3": true,
+    "depth_ge_300ppm": true,
+    "rp_lt_15re": "True",
+    "not_known_relation": true,
+    "secondary_ok": true,
+    "halves_consistent": true,
+    "fold_depth_consistent": true,
+    "shoulder_ok": true,
+    "mask_adjacency_lt_30pct": true
+   },
+   "pass": false
+  }
+ ],
+ "recovered_toi": null,
+ "is_candidate": true,
+ "verdict": "REJECTED shuffle FAP marginal: candidate SDE15.7 SNR7.3 vs 26 shuffles max SDE15.58 max SNR7.49, not significant"
+}

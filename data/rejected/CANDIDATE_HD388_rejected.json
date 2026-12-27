@@ -1,0 +1,40 @@
+{
+  "target": "HD 388",
+  "tic": 405186874,
+  "status": "ok (chunked)",
+  "best_period_d": 2.240000000000001,
+  "max_power": 8286.63655412452,
+  "duration_h": 1.2000000000000002,
+  "approx_depth": 0.0074259668058404005,
+  "n_sectors": 4,
+  "n_chunks": 2,
+  "chunks_agreeing": 2,
+  "chunk_results": [
+    {
+      "chunk": 0,
+      "sectors": 3,
+      "best_period_d": 2.240000000000001,
+      "max_power": 5339.802641743647,
+      "duration_h": 1.2000000000000002,
+      "approx_depth": 0.006494347708260406
+    },
+    {
+      "chunk": 1,
+      "sectors": 1,
+      "best_period_d": 2.240000000000001,
+      "max_power": 8286.63655412452,
+      "duration_h": 1.2000000000000002,
+      "approx_depth": 0.0074259668058404005
+    }
+  ],
+  "gates": {
+    "power_gt_1000": true,
+    "depth_0p0005_to_0p02": true,
+    "duration_1_to_6h": true,
+    "multi_sector": true,
+    "period_repeats_in_2_chunks": true,
+    "not_14d_systematic": true
+  },
+  "is_candidate": true,
+  "toi_free": true
+}

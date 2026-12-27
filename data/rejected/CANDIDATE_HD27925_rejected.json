@@ -1,0 +1,20 @@
+{
+  "target": "HD 27925",
+  "tic": 382341346,
+  "status": "ok",
+  "best_period_d": 2.250000000000001,
+  "max_power": 1949.3073145053634,
+  "duration_h": 1.2000000000000002,
+  "approx_depth": 0.0031442398830505702,
+  "n_points": 35603,
+  "n_sectors": 2,
+  "toi_free": true,
+  "gates": {
+    "power_gt_1000": true,
+    "depth_0p0005_to_0p02": true,
+    "duration_1_to_6h": true,
+    "multi_sector": true,
+    "not_14d_systematic": true
+  },
+  "is_candidate": true
+}

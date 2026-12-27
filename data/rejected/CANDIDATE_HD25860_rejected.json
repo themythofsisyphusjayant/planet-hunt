@@ -1,0 +1,20 @@
+{
+  "target": "HD 25860",
+  "tic": 144161777,
+  "status": "ok",
+  "best_period_d": 14.920000000000012,
+  "max_power": 11183.156178538642,
+  "duration_h": 2.4000000000000004,
+  "approx_depth": 0.007313111591641164,
+  "n_points": 31233,
+  "n_sectors": 2,
+  "toi_free": true,
+  "gates": {
+    "power_gt_1000": true,
+    "depth_0p0005_to_0p02": true,
+    "duration_1_to_6h": true,
+    "multi_sector": true,
+    "not_14d_systematic": true
+  },
+  "is_candidate": true
+}

@@ -1,0 +1,20 @@
+{
+  "target": "HD 82685",
+  "tic": 313026887,
+  "status": "ok",
+  "best_period_d": 1.2200000000000002,
+  "max_power": 11495.863382620555,
+  "duration_h": 3.5999999999999996,
+  "approx_depth": 0.002530002508457585,
+  "n_points": 36037,
+  "n_sectors": 2,
+  "toi_free": true,
+  "gates": {
+    "power_gt_1000": true,
+    "depth_0p0005_to_0p02": true,
+    "duration_1_to_6h": true,
+    "multi_sector": true,
+    "not_14d_systematic": true
+  },
+  "is_candidate": true
+}

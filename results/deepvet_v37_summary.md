@@ -1,0 +1,7 @@
+# Kaggle v37 vet-passers — deep vet (27 Dec 2026)
+688 checked: Kepler 400 (114 ok, 286 failed), K2 288 (47 ok, 104 failed, 137 single-quarter skip); 683 unique targets, 41 gate-passers, 3 in-kernel vet-passers (3 unique), log DONE total 688 vetted candidates 3. results.json 174,399 B parses clean after Range-resume (initial downloads truncated at 70,212 / 73,626 B); log 133,579 B.
+All 3 unique REJECTED sinusoidal/broad variables: BLS duration pinned at grid max 6.048h in-kernel; folded FWHM 20.5-55.1h vs ~3.2-5.5h expected central duration (6.5-14.1x), sine/harmonic amplitude comparable to profile depth.
+KIC 11514524 P27.705 depth305ppm FWHM46.5h exp5.5h sineP45ppm/harm2 180ppm secondary91ppm odd/even 95/400ppm; KIC 10252672 P9.980 depth1969ppm FWHM55.1h exp3.9h sine1369ppm secondary bright -196ppm; EPIC 211910338 (K2 C5+C18) P5.332 depth2782ppm FWHM20.5h exp3.2h sine1170ppm/harm2 706ppm secondary bright -228ppm.
+Note: local MAST API failing; vetted from direct archive.stsci.edu PDCSAP_FLUX quality==0 with Range-resume downloads (Kepler n 57,103 / 57,282 vs in-kernel 64,792 / 65,261; EPIC n 5,670 vs 5,809 — stricter cut, disclosed).
+No survivor. Plots vet_KIC11514524_deepvet_v37.png, vet_KIC10252672_deepvet_v37.png, vet_EPIC211910338_deepvet_v37.png, data deepvet_v37_results.json, script deepvet_v37.py.
+V38 pushed 27 Dec 2026: version 38, kernelId 150849566, seeds Kepler 114 / K2 115, exclusions checked_k 13,018 / checked_e 9,397, cands=[], verified RUNNING twice.

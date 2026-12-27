@@ -1,0 +1,20 @@
+{
+  "target": "HD 36861",
+  "tic": 436103278,
+  "status": "ok",
+  "best_period_d": 7.3700000000000045,
+  "max_power": 70811.48068787325,
+  "duration_h": 3.5999999999999996,
+  "approx_depth": 0.0023480416868744136,
+  "n_points": 88477,
+  "n_sectors": 3,
+  "toi_free": true,
+  "gates": {
+    "power_gt_1000": true,
+    "depth_0p0005_to_0p02": true,
+    "duration_1_to_6h": true,
+    "multi_sector": true,
+    "not_14d_systematic": true
+  },
+  "is_candidate": true
+}

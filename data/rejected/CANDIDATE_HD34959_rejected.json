@@ -1,0 +1,20 @@
+{
+  "target": "HD 34959",
+  "tic": 449365065,
+  "status": "ok",
+  "best_period_d": 1.6100000000000003,
+  "max_power": 275571.9633201968,
+  "duration_h": 6.0,
+  "approx_depth": 0.008043044138507427,
+  "n_points": 55531,
+  "n_sectors": 2,
+  "toi_free": true,
+  "gates": {
+    "power_gt_1000": true,
+    "depth_0p0005_to_0p02": true,
+    "duration_1_to_6h": true,
+    "multi_sector": true,
+    "not_14d_systematic": true
+  },
+  "is_candidate": true
+}
