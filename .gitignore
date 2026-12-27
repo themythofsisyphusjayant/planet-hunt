@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+*.fits
+*.npz
+*.log
+.cache/
+lightkurve-cache/
+.DS_Store
