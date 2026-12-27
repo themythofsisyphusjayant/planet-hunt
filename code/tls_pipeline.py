@@ -1,4 +1,4 @@
-"""TLS known-host residual planet hunt. Built 13 Dec 2026 after Claude+research review.
+"""TLS known-host residual planet hunt. Built 13 Dec 2026 after literature review.
 Fixes vs old BLS pipeline: TLS+SDE/SNR gates (not raw power), wotan biweight
 detrending (not SavGol cadence window), upper-only outlier clip (transits kept),
 known-host targets with known transits masked (highest prior), proper sector count,
@@ -168,7 +168,7 @@ def analyse(tid, toi):
         d1 = np.median(fb[out & (tb<mid)]) - np.median(fb[inm & (tb<mid)]) if (inm & (tb<mid)).sum()>10 else 0
         d2 = np.median(fb[out & (tb>=mid)]) - np.median(fb[inm & (tb>=mid)]) if (inm & (tb>=mid)).sum()>10 else 0
         sig["secondary_depth"] = float(secd); sig["half_depths"] = [float(d1), float(d2)]
-        # significance-based (Claude review 13 Dec): ratio cuts alone kill real planets
+        # significance-based (review 13 Dec): ratio cuts alone kill real planets
         def derr(m_in, m_out):
             if m_in.sum() < 10 or m_out.sum() < 10: return 1e9
             return float(np.sqrt(np.var(fb[m_in])/m_in.sum() + np.var(fb[m_out])/m_out.sum()))
@@ -179,7 +179,7 @@ def analyse(tid, toi):
         cuts["secondary_ok"] = bool(not (secd > 3*sec_err and prim > 0 and secd > 0.3*prim))
         cuts["halves_consistent"] = bool(d1 > 0 and d2 > 0 and abs(d1-d2) < 3*np.hypot(e1,e2))
         cuts["fold_depth_consistent"] = bool(prim > 0 and 0.5 < prim/max(sig["depth"],1e-9) < 2.5)
-        # shoulder/ringing test (Claude 13 Dec): positive flux just outside transit
+        # shoulder/ringing test (13 Dec): positive flux just outside transit
         sh = (np.abs(ph) > 1.5*hw) & (np.abs(ph) < 3.5*hw)
         shoulder = np.median(fb[sh]) - np.median(fb[out]) if sh.sum()>10 else 0
         sig["shoulder_depth"] = float(shoulder)
@@ -260,7 +260,7 @@ def main():
         heart(f"CHECKPOINT TIC {tid} -> {r.get('status')} "
               f"candidate={r.get('is_candidate')} recovered={r.get('recovered_toi')}")
         if r.get("is_candidate"):
-            # Claude review: queue candidate, do NOT stop hunt
+            # Review: queue candidate, do NOT stop hunt
             q = load_json(os.path.join(BASE, "candidate_queue.json"), [])
             q.append(r); save_json(os.path.join(BASE, "candidate_queue.json"), q)
             save_json(CAND, r)
