@@ -9348,5 +9348,460 @@
     ],
     "recovered_toi": null,
     "is_candidate": false
+  },
+  "TIC198356209": {
+    "tid": 198356209,
+    "status": "failed: ProxyError: HTTPSConnectionPool(host='mast.stsci.edu', port=443): Max retries exceeded with url: /api/v0/invoke (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection without response')))"
+  },
+  "TIC441732839": {
+    "tid": 441732839,
+    "status": "ok",
+    "n_sectors": 12,
+    "sectors": [
+      40,
+      49,
+      51,
+      54,
+      57,
+      59,
+      73,
+      76,
+      78,
+      81,
+      83,
+      86
+    ],
+    "bin_min": 20,
+    "n_points_binned": 19571,
+    "known": [],
+    "signals": [
+      {
+        "period": 5.298276776252569,
+        "T0": 2393.058713436433,
+        "duration_d": 0.11392110312350495,
+        "depth": 0.002979798641820075,
+        "sde": 9.058636087582471,
+        "snr": 4.613965515654997,
+        "odd_even_mismatch": 0.4238390047372386,
+        "distinct_transits": 52,
+        "rp_rs": 0.05130453651424079,
+        "R_star": 0.273688,
+        "known_relation": null,
+        "secondary_depth": -0.0004266918712150236,
+        "half_depths": [
+          0.0031013738052410034,
+          0.0037331198511647568
+        ],
+        "secondary_sigma": -0.8028969024783622,
+        "halves_sigma": 0.6312002483374413,
+        "shoulder_depth": 1.1145473151952245e-05,
+        "mask_adjacent_frac": 0.0,
+        "cuts": {
+          "sde_ge_9": true,
+          "snr_ge_71": false,
+          "transits_ge_3": true,
+          "odd_even_lt_3": true,
+          "depth_ge_300ppm": true,
+          "rp_lt_15re": true,
+          "not_known_relation": true,
+          "secondary_ok": true,
+          "halves_consistent": true,
+          "fold_depth_consistent": true,
+          "shoulder_ok": true,
+          "mask_adjacency_lt_30pct": true
+        },
+        "pass": false
+      },
+      {
+        "period": 9.164136311409912,
+        "T0": 2391.0141928109724,
+        "duration_d": 0.06894155683507175,
+        "depth": 0.005275462110670981,
+        "sde": 9.20931346950873,
+        "snr": 4.210016501581527,
+        "odd_even_mismatch": 0.22265471656750252,
+        "distinct_transits": 32,
+        "rp_rs": 0.06826413063309823,
+        "R_star": 0.273688,
+        "known_relation": null,
+        "secondary_depth": -2.631553045229218e-05,
+        "half_depths": [
+          0.0038865167398188794,
+          0.0045987023436103724
+        ],
+        "secondary_sigma": -0.03125220392682972,
+        "halves_sigma": 0.396453974392836,
+        "shoulder_depth": -6.561642627556097e-05,
+        "mask_adjacent_frac": 0.0,
+        "cuts": {
+          "sde_ge_9": true,
+          "snr_ge_71": false,
+          "transits_ge_3": true,
+          "odd_even_lt_3": true,
+          "depth_ge_300ppm": true,
+          "rp_lt_15re": true,
+          "not_known_relation": true,
+          "secondary_ok": true,
+          "halves_consistent": true,
+          "fold_depth_consistent": true,
+          "shoulder_ok": true,
+          "mask_adjacency_lt_30pct": true
+        },
+        "pass": false
+      },
+      {
+        "period": 2.9406056593710628,
+        "T0": 2392.8384933681887,
+        "duration_d": 0.03572527377565914,
+        "depth": 0.004091186147963777,
+        "sde": 9.617373832764065,
+        "snr": 5.007564862827971,
+        "odd_even_mismatch": 0.5588314479819821,
+        "distinct_transits": 86,
+        "rp_rs": 0.06011556451841738,
+        "R_star": 0.273688,
+        "known_relation": null,
+        "secondary_depth": -0.00039214059482550745,
+        "half_depths": [
+          0.0032271578934203182,
+          0.004737615346691371
+        ],
+        "secondary_sigma": -0.5235763139641715,
+        "halves_sigma": 1.0917683140018941,
+        "shoulder_depth": -0.000558182411453445,
+        "mask_adjacent_frac": 0.0,
+        "cuts": {
+          "sde_ge_9": true,
+          "snr_ge_71": false,
+          "transits_ge_3": true,
+          "odd_even_lt_3": true,
+          "depth_ge_300ppm": true,
+          "rp_lt_15re": true,
+          "not_known_relation": true,
+          "secondary_ok": true,
+          "halves_consistent": true,
+          "fold_depth_consistent": true,
+          "shoulder_ok": true,
+          "mask_adjacency_lt_30pct": true
+        },
+        "pass": false
+      }
+    ],
+    "recovered_toi": null,
+    "is_candidate": false
+  },
+  "TIC353808664": {
+    "tid": 353808664,
+    "status": "ok",
+    "n_sectors": 12,
+    "sectors": [
+      40,
+      48,
+      50,
+      53,
+      55,
+      56,
+      58,
+      76,
+      78,
+      81,
+      83,
+      86
+    ],
+    "bin_min": 20,
+    "n_points_binned": 20174,
+    "known": [],
+    "signals": [
+      {
+        "period": 13.026284746891214,
+        "T0": 2402.2972543331316,
+        "duration_d": 0.1591182872566939,
+        "depth": 0.003814842675188168,
+        "sde": 9.925162727090125,
+        "snr": 7.233441227211427,
+        "odd_even_mismatch": 0.9885884038655016,
+        "distinct_transits": 20,
+        "rp_rs": 0.05804978635978099,
+        "R_star": 0.273723,
+        "known_relation": null,
+        "secondary_depth": 0.00154612846716351,
+        "half_depths": [
+          0.003708435779551267,
+          0.004073574712284644
+        ],
+        "secondary_sigma": 3.868260383564776,
+        "halves_sigma": 0.3943169757457532,
+        "shoulder_depth": -0.001205543562424527,
+        "mask_adjacent_frac": 0.0,
+        "cuts": {
+          "sde_ge_9": true,
+          "snr_ge_71": true,
+          "transits_ge_3": true,
+          "odd_even_lt_3": true,
+          "depth_ge_300ppm": true,
+          "rp_lt_15re": true,
+          "not_known_relation": true,
+          "secondary_ok": false,
+          "halves_consistent": true,
+          "fold_depth_consistent": true,
+          "shoulder_ok": true,
+          "mask_adjacency_lt_30pct": true
+        },
+        "pass": false
+      },
+      {
+        "period": 12.947505734767434,
+        "T0": 2395.8080856778874,
+        "duration_d": 0.1183280475313889,
+        "depth": 0.004191561679418032,
+        "sde": 10.941939774111766,
+        "snr": 7.123579286236723,
+        "odd_even_mismatch": 1.011969696334225,
+        "distinct_transits": 20,
+        "rp_rs": 0.06084855092894649,
+        "R_star": 0.273723,
+        "known_relation": null,
+        "secondary_depth": 0.0014271260957534615,
+        "half_depths": [
+          0.0038732386919962947,
+          0.002169642242394909
+        ],
+        "secondary_sigma": 2.4722199092761183,
+        "halves_sigma": 1.4843130109939389,
+        "shoulder_depth": -0.0007744461695377014,
+        "mask_adjacent_frac": 0.0,
+        "cuts": {
+          "sde_ge_9": true,
+          "snr_ge_71": true,
+          "transits_ge_3": true,
+          "odd_even_lt_3": true,
+          "depth_ge_300ppm": true,
+          "rp_lt_15re": true,
+          "not_known_relation": true,
+          "secondary_ok": true,
+          "halves_consistent": true,
+          "fold_depth_consistent": true,
+          "shoulder_ok": true,
+          "mask_adjacency_lt_30pct": true
+        },
+        "pass": true
+      },
+      {
+        "period": 2.0982675175966157,
+        "T0": 2391.1131976820357,
+        "duration_d": 0.08778252031242546,
+        "depth": 0.0022684407167180565,
+        "sde": 9.683464017279244,
+        "snr": 8.32601064022832,
+        "odd_even_mismatch": 0.9651056954954755,
+        "distinct_transits": 130,
+        "rp_rs": 0.04476370516129799,
+        "R_star": 0.273723,
+        "known_relation": null,
+        "secondary_depth": -0.0015335993343549292,
+        "half_depths": [
+          0.0019583707624020175,
+          0.0016610652196489273
+        ],
+        "secondary_sigma": -6.391224114080008,
+        "halves_sigma": 0.5788302559341463,
+        "shoulder_depth": -0.0008029569755323429,
+        "mask_adjacent_frac": 0.0,
+        "cuts": {
+          "sde_ge_9": true,
+          "snr_ge_71": true,
+          "transits_ge_3": true,
+          "odd_even_lt_3": true,
+          "depth_ge_300ppm": true,
+          "rp_lt_15re": true,
+          "not_known_relation": true,
+          "secondary_ok": true,
+          "halves_consistent": true,
+          "fold_depth_consistent": true,
+          "shoulder_ok": true,
+          "mask_adjacency_lt_30pct": true
+        },
+        "pass": true
+      }
+    ],
+    "recovered_toi": null,
+    "is_candidate": true
+  },
+  "TIC150319394": {
+    "tid": 150319394,
+    "status": "failed: ProxyError: HTTPSConnectionPool(host='mast.stsci.edu', port=443): Max retries exceeded with url: /api/v0/invoke (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection without response')))"
+  },
+  "TIC307713962": {
+    "tid": 307713962,
+    "status": "failed: ProxyError: HTTPSConnectionPool(host='mast.stsci.edu', port=443): Max retries exceeded with url: /api/v0/invoke (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection without response')))"
+  },
+  "TIC229641295": {
+    "tid": 229641295,
+    "status": "failed: ProxyError: HTTPSConnectionPool(host='mast.stsci.edu', port=443): Max retries exceeded with url: /api/v0/invoke (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection without response')))"
+  },
+  "TIC179515092": {
+    "tid": 179515092,
+    "status": "failed: ProxyError: HTTPSConnectionPool(host='mast.stsci.edu', port=443): Max retries exceeded with url: /api/v0/invoke (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection without response')))"
+  },
+  "TIC233570240": {
+    "tid": 233570240,
+    "status": "failed: RemoteServiceError: Request failed.  If this problem persists, please notify archive[at]stsci.edu.'"
+  },
+  "TIC349307891": {
+    "tid": 349307891,
+    "status": "failed: RemoteServiceError: Request failed.  If this problem persists, please notify archive[at]stsci.edu.'"
+  },
+  "TIC372817060": {
+    "tid": 372817060,
+    "status": "failed: ProxyError: HTTPSConnectionPool(host='mast.stsci.edu', port=443): Max retries exceeded with url: /api/v0/invoke (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection without response')))"
+  },
+  "TIC150430860": {
+    "tid": 150430860,
+    "status": "failed: RemoteServiceError: Request failed.  If this problem persists, please notify archive[at]stsci.edu.'"
+  },
+  "TIC260985100": {
+    "tid": 260985100,
+    "status": "failed: ProxyError: HTTPSConnectionPool(host='mast.stsci.edu', port=443): Max retries exceeded with url: /api/v0/invoke (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection without response')))"
+  },
+  "TIC38709256": {
+    "tid": 38709256,
+    "status": "ok",
+    "n_sectors": 12,
+    "sectors": [
+      27,
+      30,
+      32,
+      35,
+      38,
+      62,
+      64,
+      67,
+      87,
+      90,
+      95,
+      98
+    ],
+    "bin_min": 20,
+    "n_points_binned": 20014,
+    "known": [],
+    "signals": [
+      {
+        "period": 14.39719147701223,
+        "T0": 2045.1593622592695,
+        "duration_d": 0.0997835508064469,
+        "depth": 0.0021651112641623005,
+        "sde": 10.775605985251087,
+        "snr": 6.922013657683507,
+        "odd_even_mismatch": 0.7483104647919492,
+        "distinct_transits": 21,
+        "rp_rs": 0.04373231013804361,
+        "R_star": 0.277296,
+        "known_relation": null,
+        "secondary_depth": -0.00020164255873034165,
+        "half_depths": [
+          0.001087870330720886,
+          0.0006779261380484014
+        ],
+        "secondary_sigma": -0.9434010715603718,
+        "halves_sigma": 0.7157864378720178,
+        "shoulder_depth": 0.00012405020824890478,
+        "mask_adjacent_frac": 0.0,
+        "cuts": {
+          "sde_ge_9": true,
+          "snr_ge_71": false,
+          "transits_ge_3": true,
+          "odd_even_lt_3": true,
+          "depth_ge_300ppm": true,
+          "rp_lt_15re": true,
+          "not_known_relation": true,
+          "secondary_ok": true,
+          "halves_consistent": true,
+          "fold_depth_consistent": false,
+          "shoulder_ok": true,
+          "mask_adjacency_lt_30pct": true
+        },
+        "pass": false
+      },
+      {
+        "period": 20.2345804323681,
+        "T0": 2046.365172259897,
+        "duration_d": 0.15411015068995687,
+        "depth": 0.0019298138137844312,
+        "sde": 11.327327709647802,
+        "snr": 6.547127165252302,
+        "odd_even_mismatch": 0.8764892936411038,
+        "distinct_transits": 12,
+        "rp_rs": 0.041287635786551334,
+        "R_star": 0.277296,
+        "known_relation": null,
+        "secondary_depth": 0.00016887919718455713,
+        "half_depths": [
+          0.0016767821294161322,
+          0.0007747162167192068
+        ],
+        "secondary_sigma": 0.8775987794696789,
+        "halves_sigma": 1.3954491281596542,
+        "shoulder_depth": 0.0003212314002882799,
+        "mask_adjacent_frac": 0.0,
+        "cuts": {
+          "sde_ge_9": true,
+          "snr_ge_71": false,
+          "transits_ge_3": true,
+          "odd_even_lt_3": true,
+          "depth_ge_300ppm": true,
+          "rp_lt_15re": true,
+          "not_known_relation": true,
+          "secondary_ok": true,
+          "halves_consistent": true,
+          "fold_depth_consistent": true,
+          "shoulder_ok": true,
+          "mask_adjacency_lt_30pct": true
+        },
+        "pass": false
+      },
+      {
+        "period": 20.168594950739188,
+        "T0": 2046.529709893655,
+        "duration_d": 0.1146273848107117,
+        "depth": 0.0022308772100647634,
+        "sde": 10.17054745098334,
+        "snr": 6.411918648521281,
+        "odd_even_mismatch": 2.1854960557215617,
+        "distinct_transits": 9,
+        "rp_rs": 0.04439153300150688,
+        "R_star": 0.277296,
+        "known_relation": null,
+        "secondary_depth": -5.414745686271871e-05,
+        "half_depths": [
+          0.0009448793869296646,
+          0.0018410073356068812
+        ],
+        "secondary_sigma": -0.2866624360554533,
+        "halves_sigma": 1.4085284817166077,
+        "shoulder_depth": 0.00027767265211564585,
+        "mask_adjacent_frac": 0.0,
+        "cuts": {
+          "sde_ge_9": true,
+          "snr_ge_71": false,
+          "transits_ge_3": true,
+          "odd_even_lt_3": true,
+          "depth_ge_300ppm": true,
+          "rp_lt_15re": true,
+          "not_known_relation": true,
+          "secondary_ok": true,
+          "halves_consistent": true,
+          "fold_depth_consistent": true,
+          "shoulder_ok": true,
+          "mask_adjacency_lt_30pct": true
+        },
+        "pass": false
+      }
+    ],
+    "recovered_toi": null,
+    "is_candidate": false
+  },
+  "TIC38584748": {
+    "tid": 38584748,
+    "status": "failed: RemoteServiceError: Request failed.  If this problem persists, please notify archive[at]stsci.edu.'"
   }
 }
