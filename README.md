@@ -42,7 +42,7 @@ Four QLP3 gate-passers survived an initial corrected-flux fold but were wounded 
 ## Search routes
 
 1. **TOI-host residuals (TESS).** Known transits are masked and Transit Least Squares (TLS) is run on the residuals of known planet hosts, searching for additional planets. Four pools totalling 6,358 hosts (4,840 + 1,299 + 201 + 18) have been searched, plus retry passes for download failures. TIC 177254988 and TIC 340144218 originate from this route.
-2. **QLP faint M dwarfs (TESS).** Ranked 250-star pools of faint, many-sector M dwarfs, where small planets produce deeper transits. QLP1, QLP2 and QLP3 are complete. QLP3 finished at 250/250 checked: 149 searched successfully, 101 download failures owed retry and not counted as searched. Download-failed stars are queued for retry and are never counted as searched. Note: the default QLP flux column is raw SAP flux; gate-passing signals can be systematics that corrected flux removes. The most recent QLP3 gate-passers deep-vetted and rejected as activity/systematics/noise are TIC 232604058, TIC 307290964, TIC 407615898, TIC 348994378 and TIC 229975344 (all three of its signals rejected, corrected folds retaining only 5%, 36% and 15% of claimed depth; judgment odds ~5%, not promoted). A retry pass over the 101 QLP3 download failures is now running; those stars are not counted as searched until the retry completes.
+2. **QLP faint M dwarfs (TESS).** Ranked 250-star pools of faint, many-sector M dwarfs, where small planets produce deeper transits. QLP1, QLP2 and QLP3 are complete. QLP3 finished at 250/250 checked: 149 searched successfully, 101 download failures owed retry and not counted as searched. Download-failed stars are queued for retry and are never counted as searched. Note: the default QLP flux column is raw SAP flux; gate-passing signals can be systematics that corrected flux removes. The most recent QLP3 gate-passers deep-vetted and rejected as activity/systematics/noise are TIC 232604058, TIC 307290964, TIC 407615898, TIC 348994378 and TIC 229975344 (all three of its signals rejected, corrected folds retaining only 5%, 36% and 15% of claimed depth; judgment odds ~5%, not promoted). A retry pass over the 101 QLP3 download failures is running: 14/101 checked at snapshot (12 searched successfully, 2 failed again and still owed retry); stars are not counted as searched until the retry succeeds. The first two retry gate-passers were deep-vetted and rejected as activity/systematics/noise, not promoted: TIC 366518456 (P = 13.4610 d, corrected fold 2,253 ppm, 40% of claimed depth retained, duration 1.47× the physical maximum, period near the 13.7 d TESS orbit; judgment odds ~5–10%) and TIC 231725401 (P = 13.3454 d, corrected fold 1,547 ppm, 22% retained, duration 1.91× the physical maximum, V-shaped profile; judgment odds ~5%). No TRICERATOPS run exists for either, so no FPP/NFPP is quoted.
 3. **Kepler + K2 (Kaggle).** The same search design applied to Kepler and K2 targets in successive kernel versions. Versions v38 and v39 completed with no survivor (292 and 296 Kepler targets checked respectively). Version v40 completed with both queues finished: 800 targets checked (792 unique; Kepler 400, K2 400), 138 gate-passers and 7 in-kernel vet-passers, all seven rejected as sinusoidal/broad variables (see [`results/deepvet_v40_summary.md`](results/deepvet_v40_summary.md)). Version v41 is running at snapshot. Checked stars are excluded from subsequent versions, so coverage accumulates monotonically.
 
 ## Vetting
@@ -65,7 +65,7 @@ Surviving candidates are subjected to explicit kill tests — red-noise surrogat
 ## Scale
 
 - TOI-host route: 6,358 hosts across four pools, plus retries.
-- QLP route: three 250-star pools complete (QLP3: 149/250 searched; retry pass over the 101 download failures running).
+- QLP route: three 250-star pools complete (QLP3: 149/250 searched; retry pass over the 101 download failures at 14/101 checked, 12 searched, 2 failed again).
 - Kepler/K2: 41 Kaggle kernel versions, hundreds of targets per version; v40 checked 800 targets with no survivor, v41 running.
 - Gate-passing signals rejected as variable stars, eclipsing binaries, systematics or noise number in the hundreds across all routes; rejection records are in [`data/rejected/`](data/rejected/).
 - Two apparent candidates were rediscoveries of known planets (TOI-4556.02, TOI-237 c) and were removed without claim.
@@ -89,6 +89,8 @@ All figures in this repository are generated on Kaggle (candidate figures: kerne
 | `figures/kaggle_fold_TIC340144218.png` | Kaggle, `deep-candidates-177-340-339` v3, SPOC PDCSAP corrected flux |
 | `figures/kaggle_shuffle_TIC340144218.png` | Kaggle, `deep-candidates-177-340-339` v3, SPOC PDCSAP corrected flux |
 | `figures/kaggle_vet_TIC229975344.png` | Kaggle, `planet-vet-graphs` v7, QLP corrected flux; rejected gate-passer, all three signals |
+| `figures/kaggle_vet_TIC366518456.png` | Kaggle, `planet-vet-graphs` v8, QLP corrected flux; rejected QLP3-retry gate-passer, 40% of claimed depth retained |
+| `figures/kaggle_vet_TIC231725401.png` | Kaggle, `planet-vet-graphs` v9, QLP corrected flux; rejected QLP3-retry gate-passer, 22% of claimed depth retained |
 
 ## Reproduction
 
