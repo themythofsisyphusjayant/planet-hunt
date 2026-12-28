@@ -80,14 +80,14 @@ Surviving candidates are subjected to explicit kill tests — red-noise surrogat
 
 ## Figures
 
-All figures in this repository are generated on Kaggle (kernel `deep-candidates-177-340-339`). Per-sector and PRF-localization graphs do not yet have Kaggle versions; that gap is noted here rather than filled with local plots, and Kaggle versions are to be added when generated.
+All figures in this repository are generated on Kaggle (kernel `deep-candidates-177-340-339`, v3). Both candidates use SPOC photometry, whose default flux column is the corrected PDCSAP flux; the folded depths in the kernel output (TIC 177254988: 357.5 ± 42.5 ppm; TIC 340144218: 1,887 ± 227 ppm) match the corrected-flux values from the local analysis. A flux-column selection fault in that kernel affected only its QLP target, TIC 339958142; no figure or number from that target's kernel run is used here. Per-sector and PRF-localization graphs do not yet have Kaggle versions; that gap is noted here rather than filled with local plots, and Kaggle versions are to be added when generated.
 
 | Figure | Provenance |
 |---|---|
-| `figures/kaggle_fold_TIC177254988.png` | Kaggle, `deep-candidates-177-340-339` v4 |
-| `figures/kaggle_injections_TIC177254988.png` | Kaggle, `deep-candidates-177-340-339` |
-| `figures/kaggle_fold_TIC340144218.png` | Kaggle, `deep-candidates-177-340-339` |
-| `figures/kaggle_shuffle_TIC340144218.png` | Kaggle, `deep-candidates-177-340-339` |
+| `figures/kaggle_fold_TIC177254988.png` | Kaggle, `deep-candidates-177-340-339` v3, SPOC PDCSAP corrected flux |
+| `figures/kaggle_injections_TIC177254988.png` | Kaggle, `deep-candidates-177-340-339` v3, SPOC PDCSAP corrected flux |
+| `figures/kaggle_fold_TIC340144218.png` | Kaggle, `deep-candidates-177-340-339` v3, SPOC PDCSAP corrected flux |
+| `figures/kaggle_shuffle_TIC340144218.png` | Kaggle, `deep-candidates-177-340-339` v3, SPOC PDCSAP corrected flux |
 
 ## Reproduction
 
