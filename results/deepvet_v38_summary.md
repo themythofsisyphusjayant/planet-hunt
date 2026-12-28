@@ -1,0 +1,7 @@
+# Kaggle v38 vet-passers — deep vet (27 Dec 2026)
+292 checked, all Kepler (242 ok, 50 failed; time budget exhausted before K2 queue); 289 unique targets, 56 gate-passers, 3 in-kernel vet-passers, log DONE total 292 vetted candidates 3. results.json 135,414 B parses clean; log 74,118 B.
+All 3 REJECTED sinusoidal/broad variables: BLS duration pinned at grid max 6.048h in-kernel; folded FWHM 15.0-60.6h vs ~2.5-3.8h expected central duration (5.9-15.8x), sine amplitude comparable to profile depth, secondary bright (negative).
+KIC 3238591 P9.352 depth9522ppm FWHM60.6h exp3.8h sine7012ppm/harm2 1422ppm secondary -4185ppm odd/even 8831/9529ppm; KIC 3836987 P7.247 depth2666ppm FWHM42.6h exp3.5h sine1833ppm secondary -1190ppm odd/even 2525/2469ppm; KIC 11909897 P2.769 depth918ppm FWHM15.0h exp2.5h sine575ppm/harm2 185ppm secondary -189ppm odd/even 777/675ppm.
+No KOI disposition for any of the three in exoplanetarchive cumulative table. Vetted from lightkurve MAST Kepler PDCSAP (archive.stsci.edu direct listing returned 503/disconnects); point counts match in-kernel (65264/65242/64797).
+No survivor. Plots vet_KIC3238591_deepvet_v38.png, vet_KIC3836987_deepvet_v38.png, vet_KIC11909897_deepvet_v38.png, data deepvet_v38_results.json, script deepvet_v38.py.
+V39 pushed 27 Dec 2026: version 39, kernelId 150849566, seeds Kepler 116 / K2 117, exclusions checked_k 13,307 / checked_e 9,397, cands=[], verified RUNNING twice.

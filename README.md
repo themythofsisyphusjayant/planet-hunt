@@ -1,7 +1,7 @@
 # Planet Hunt
 
 **Author:** Jayant Dubey
-**Snapshot:** 27 December 2026 — search ongoing
+**Snapshot:** 28 December 2026 — search ongoing
 
 A systematic search for transiting exoplanet candidates in public **TESS, Kepler and K2** photometry, with full vetting records: surviving candidates, rejected impostors, pipelines, pool data and figures.
 
@@ -16,6 +16,10 @@ Odds are judgment estimates after vetting, not formal probabilities. FPP/NFPP ar
 | TIC 177254988 (TOI-4405) | 3.600819 d | Unconfirmed, unvalidated | 9.39% / 4.768% | ~75–80% |
 | TIC 340144218 | 20.1416 d | Unconfirmed, unvalidated | 22.54% / 20.13% | ~20–35% |
 | TIC 339958142 | 6.7264 d | Rejected as a detection | 18.11% / 9.89% | ~5% |
+| TIC 364588832 | 12.4927 d | Wounded, not promoted | not obtained | ~10–15% |
+| TIC 160519455 | 15.7794 d | Wounded, not promoted | not obtained | ~10–15% |
+| TIC 229707739 | 9.8402 d | Wounded, not promoted | not obtained | ~10% |
+| TIC 48415824 | 10.4686 d | Wounded, not promoted | not obtained | ~10–15% |
 
 ### TIC 177254988
 
@@ -31,11 +35,15 @@ A 20.1416-day, ~1,900 ppm signal (~3.9 R⊕ if planetary). PRF localization is o
 
 Retained as a negative result. A red-noise null test reproduced signals of equal or greater strength in 1 of 16 surrogates (6.3%), exceeding the pre-registered 5% kill criterion. The signal is therefore rejected as a detection.
 
+### Wounded QLP3 signals (not promoted)
+
+Four QLP3 gate-passers survived an initial corrected-flux fold but were wounded on deeper vetting — durations well above the physical maximum for the host star, corrected-flux period searches that do not independently recover the signal, and epoch/sector dependence. They are recorded for completeness and are **not promoted as candidates**: TIC 364588832, TIC 160519455, TIC 229707739 and TIC 48415824 (judgment odds ~10–15% each). No TRICERATOPS run exists for any of the four, so no FPP/NFPP is quoted for them. Deep summaries for the first two are in [`docs/`](docs/).
+
 ## Search routes
 
 1. **TOI-host residuals (TESS).** Known transits are masked and Transit Least Squares (TLS) is run on the residuals of known planet hosts, searching for additional planets. Four pools totalling 6,358 hosts (4,840 + 1,299 + 201 + 18) have been searched, plus retry passes for download failures. TIC 177254988 and TIC 340144218 originate from this route.
-2. **QLP faint M dwarfs (TESS).** Ranked 250-star pools of faint, many-sector M dwarfs, where small planets produce deeper transits. QLP1 and QLP2 are complete; QLP3 is in progress (83/250 checked at snapshot). Download-failed stars are queued for retry and are never counted as searched. Note: the default QLP flux column is raw SAP flux; gate-passing signals can be systematics that corrected flux removes.
-3. **Kepler + K2 (Kaggle).** The same search design applied to Kepler and K2 targets in successive kernel versions (v38 running at snapshot). Checked stars are excluded from subsequent versions, so coverage accumulates monotonically.
+2. **QLP faint M dwarfs (TESS).** Ranked 250-star pools of faint, many-sector M dwarfs, where small planets produce deeper transits. QLP1 and QLP2 are complete; QLP3 is in progress (239/250 checked at snapshot: 138 searched successfully, 101 download failures owed retry and not counted as searched). Download-failed stars are queued for retry and are never counted as searched. Note: the default QLP flux column is raw SAP flux; gate-passing signals can be systematics that corrected flux removes.
+3. **Kepler + K2 (Kaggle).** The same search design applied to Kepler and K2 targets in successive kernel versions (v38 and v39 complete with no survivor — 292 and 296 Kepler targets checked respectively, all vet-passers rejected as sinusoidal/broad variables; v40 running at snapshot). Checked stars are excluded from subsequent versions, so coverage accumulates monotonically.
 
 ## Vetting
 
@@ -58,7 +66,7 @@ Surviving candidates are subjected to explicit kill tests — red-noise surrogat
 
 - TOI-host route: 6,358 hosts across four pools, plus retries.
 - QLP route: two 250-star pools complete, third in progress.
-- Kepler/K2: 38 Kaggle kernel versions, hundreds of targets per version.
+- Kepler/K2: 40 Kaggle kernel versions, hundreds of targets per version.
 - Gate-passing signals rejected as variable stars, eclipsing binaries, systematics or noise number in the hundreds across all routes; rejection records are in [`data/rejected/`](data/rejected/).
 - Two apparent candidates were rediscoveries of known planets (TOI-4556.02, TOI-237 c) and were removed without claim.
 
@@ -67,8 +75,19 @@ Surviving candidates are subjected to explicit kill tests — red-noise surrogat
 - [`docs/`](docs/) — deep-analysis summaries for the three candidates, red-team/falsification reports, and the literature review underlying the vetting standards. Documents are dated; where estimates changed, the table above is current.
 - [`code/`](code/) — search pipelines (`tls_pipeline.py`, `qlp_pipeline.py`), pool builders, and Kaggle kernel builders.
 - [`data/`](data/) — pool star lists, per-pool results, candidate queue, retry lists, rejected-candidate records.
-- [`figures/`](figures/) — folded light curves, shuffle tests, per-sector depths, PRF localization, injection–recovery.
+- [`figures/`](figures/) — Kaggle-generated folded light curves, shuffle tests and injection–recovery. Provenance is listed under Figures below.
 - [`results/`](results/) — per-version Kaggle vetting summaries.
+
+## Figures
+
+All figures in this repository are generated on Kaggle (kernel `deep-candidates-177-340-339`). Per-sector and PRF-localization graphs do not yet have Kaggle versions; that gap is noted here rather than filled with local plots, and Kaggle versions are to be added when generated.
+
+| Figure | Provenance |
+|---|---|
+| `figures/kaggle_fold_TIC177254988.png` | Kaggle, `deep-candidates-177-340-339` v4 |
+| `figures/kaggle_injections_TIC177254988.png` | Kaggle, `deep-candidates-177-340-339` |
+| `figures/kaggle_fold_TIC340144218.png` | Kaggle, `deep-candidates-177-340-339` |
+| `figures/kaggle_shuffle_TIC340144218.png` | Kaggle, `deep-candidates-177-340-339` |
 
 ## Reproduction
 
