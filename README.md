@@ -42,7 +42,7 @@ Four QLP3 gate-passers survived an initial corrected-flux fold but were wounded 
 ## Search routes
 
 1. **TOI-host residuals (TESS).** Known transits are masked and Transit Least Squares (TLS) is run on the residuals of known planet hosts, searching for additional planets. Four pools totalling 6,358 hosts (4,840 + 1,299 + 201 + 18) have been searched, plus retry passes for download failures. TIC 177254988 and TIC 340144218 originate from this route.
-2. **QLP faint M dwarfs (TESS).** Ranked 250-star pools of faint, many-sector M dwarfs, where small planets produce deeper transits. QLP1, QLP2 and QLP3 are complete. QLP3 finished at 250/250 checked: 149 searched successfully, 101 download failures owed retry and not counted as searched. Download-failed stars are queued for retry and are never counted as searched. Note: the default QLP flux column is raw SAP flux; gate-passing signals can be systematics that corrected flux removes. The most recent QLP3 gate-passers deep-vetted and rejected as activity/systematics/noise are TIC 232604058, TIC 307290964, TIC 407615898 and TIC 348994378; TIC 229975344 is queued awaiting deep vetting and is not a candidate claim.
+2. **QLP faint M dwarfs (TESS).** Ranked 250-star pools of faint, many-sector M dwarfs, where small planets produce deeper transits. QLP1, QLP2 and QLP3 are complete. QLP3 finished at 250/250 checked: 149 searched successfully, 101 download failures owed retry and not counted as searched. Download-failed stars are queued for retry and are never counted as searched. Note: the default QLP flux column is raw SAP flux; gate-passing signals can be systematics that corrected flux removes. The most recent QLP3 gate-passers deep-vetted and rejected as activity/systematics/noise are TIC 232604058, TIC 307290964, TIC 407615898, TIC 348994378 and TIC 229975344 (all three of its signals rejected, corrected folds retaining only 5%, 36% and 15% of claimed depth; judgment odds ~5%, not promoted). A retry pass over the 101 QLP3 download failures is now running; those stars are not counted as searched until the retry completes.
 3. **Kepler + K2 (Kaggle).** The same search design applied to Kepler and K2 targets in successive kernel versions. Versions v38 and v39 completed with no survivor (292 and 296 Kepler targets checked respectively). Version v40 completed with both queues finished: 800 targets checked (792 unique; Kepler 400, K2 400), 138 gate-passers and 7 in-kernel vet-passers, all seven rejected as sinusoidal/broad variables (see [`results/deepvet_v40_summary.md`](results/deepvet_v40_summary.md)). Version v41 is running at snapshot. Checked stars are excluded from subsequent versions, so coverage accumulates monotonically.
 
 ## Vetting
@@ -65,7 +65,7 @@ Surviving candidates are subjected to explicit kill tests — red-noise surrogat
 ## Scale
 
 - TOI-host route: 6,358 hosts across four pools, plus retries.
-- QLP route: three 250-star pools complete (QLP3: 149/250 searched, 101 download failures owed retry).
+- QLP route: three 250-star pools complete (QLP3: 149/250 searched; retry pass over the 101 download failures running).
 - Kepler/K2: 41 Kaggle kernel versions, hundreds of targets per version; v40 checked 800 targets with no survivor, v41 running.
 - Gate-passing signals rejected as variable stars, eclipsing binaries, systematics or noise number in the hundreds across all routes; rejection records are in [`data/rejected/`](data/rejected/).
 - Two apparent candidates were rediscoveries of known planets (TOI-4556.02, TOI-237 c) and were removed without claim.
@@ -80,7 +80,7 @@ Surviving candidates are subjected to explicit kill tests — red-noise surrogat
 
 ## Figures
 
-All figures in this repository are generated on Kaggle (kernel `deep-candidates-177-340-339`, v3). Both candidates use SPOC photometry, whose default flux column is the corrected PDCSAP flux; the folded depths in the kernel output (TIC 177254988: 357.5 ± 42.5 ppm; TIC 340144218: 1,887 ± 227 ppm) match the corrected-flux values from the local analysis. A flux-column selection fault in that kernel affected only its QLP target, TIC 339958142; no figure or number from that target's kernel run is used here. Per-sector and PRF-localization graphs do not yet have Kaggle versions; that gap is noted here rather than filled with local plots, and Kaggle versions are to be added when generated.
+All figures in this repository are generated on Kaggle (candidate figures: kernel `deep-candidates-177-340-339`, v3; vetting figures: kernel `planet-vet-graphs`). Both candidates use SPOC photometry, whose default flux column is the corrected PDCSAP flux; the folded depths in the kernel output (TIC 177254988: 357.5 ± 42.5 ppm; TIC 340144218: 1,887 ± 227 ppm) match the corrected-flux values from the local analysis. A flux-column selection fault in that kernel affected only its QLP target, TIC 339958142; no figure or number from that target's kernel run is used here. Per-sector and PRF-localization graphs do not yet have Kaggle versions; that gap is noted here rather than filled with local plots, and Kaggle versions are to be added when generated.
 
 | Figure | Provenance |
 |---|---|
@@ -88,6 +88,7 @@ All figures in this repository are generated on Kaggle (kernel `deep-candidates-
 | `figures/kaggle_injections_TIC177254988.png` | Kaggle, `deep-candidates-177-340-339` v3, SPOC PDCSAP corrected flux |
 | `figures/kaggle_fold_TIC340144218.png` | Kaggle, `deep-candidates-177-340-339` v3, SPOC PDCSAP corrected flux |
 | `figures/kaggle_shuffle_TIC340144218.png` | Kaggle, `deep-candidates-177-340-339` v3, SPOC PDCSAP corrected flux |
+| `figures/kaggle_vet_TIC229975344.png` | Kaggle, `planet-vet-graphs` v7, QLP corrected flux; rejected gate-passer, all three signals |
 
 ## Reproduction
 
