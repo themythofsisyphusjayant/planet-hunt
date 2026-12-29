@@ -15201,5 +15201,440 @@
     ],
     "recovered_toi": null,
     "is_candidate": false
+  },
+  "TIC308662088": {
+    "tid": 308662088,
+    "status": "ok",
+    "n_sectors": 12,
+    "sectors": [
+      28,
+      32,
+      34,
+      36,
+      38,
+      61,
+      64,
+      65,
+      69,
+      89,
+      90,
+      96
+    ],
+    "bin_min": 20,
+    "n_points_binned": 19405,
+    "known": [],
+    "signals": [
+      {
+        "period": 14.61502831005578,
+        "T0": 2073.036355402863,
+        "duration_d": 0.137646419221708,
+        "depth": 0.0013889138575327031,
+        "sde": 10.029714558867916,
+        "snr": 6.150083008235608,
+        "odd_even_mismatch": 1.720037701015996,
+        "distinct_transits": 17,
+        "rp_rs": 0.03502675987708856,
+        "R_star": 0.2892,
+        "known_relation": null,
+        "secondary_depth": -0.0002962743496419673,
+        "half_depths": [
+          0.0010826754265295113,
+          0.0013278518955781582
+        ],
+        "secondary_sigma": -1.4990361574929312,
+        "halves_sigma": 0.5747550574906733,
+        "shoulder_depth": 4.77183788638591e-05,
+        "mask_adjacent_frac": 0.0,
+        "cuts": {
+          "sde_ge_9": true,
+          "snr_ge_71": false,
+          "transits_ge_3": true,
+          "odd_even_lt_3": true,
+          "depth_ge_300ppm": true,
+          "rp_lt_15re": true,
+          "not_known_relation": true,
+          "secondary_ok": true,
+          "halves_consistent": true,
+          "fold_depth_consistent": true,
+          "shoulder_ok": true,
+          "mask_adjacency_lt_30pct": true
+        },
+        "pass": false
+      },
+      {
+        "period": 12.958404526310378,
+        "T0": 2074.7136508015024,
+        "duration_d": 0.1345876099056701,
+        "depth": 0.0012364956633375002,
+        "sde": 9.530928624143005,
+        "snr": 6.092421635903254,
+        "odd_even_mismatch": 0.41086220385691274,
+        "distinct_transits": 20,
+        "rp_rs": 0.033049021709395957,
+        "R_star": 0.2892,
+        "known_relation": null,
+        "secondary_depth": 0.0004949818976599518,
+        "half_depths": [
+          0.0010593363192137328,
+          0.0013266882859105378
+        ],
+        "secondary_sigma": 2.6112644649538383,
+        "halves_sigma": 0.7136999738496494,
+        "shoulder_depth": 4.4285166148183563e-05,
+        "mask_adjacent_frac": 0.0,
+        "cuts": {
+          "sde_ge_9": true,
+          "snr_ge_71": false,
+          "transits_ge_3": true,
+          "odd_even_lt_3": true,
+          "depth_ge_300ppm": true,
+          "rp_lt_15re": true,
+          "not_known_relation": true,
+          "secondary_ok": true,
+          "halves_consistent": true,
+          "fold_depth_consistent": true,
+          "shoulder_ok": true,
+          "mask_adjacency_lt_30pct": true
+        },
+        "pass": false
+      },
+      {
+        "period": 15.70119016523268,
+        "T0": 2062.3958180001537,
+        "duration_d": 0.13347531560892895,
+        "depth": 0.0014064908959018352,
+        "sde": 10.43214043976814,
+        "snr": 5.690625695013034,
+        "odd_even_mismatch": 0.25320968778314473,
+        "distinct_transits": 18,
+        "rp_rs": 0.035247699093415366,
+        "R_star": 0.2892,
+        "known_relation": null,
+        "secondary_depth": -0.0001713747483260697,
+        "half_depths": [
+          0.0008825697375600683,
+          0.0012229814403175165
+        ],
+        "secondary_sigma": -0.9921960341668543,
+        "halves_sigma": 0.7778582818764352,
+        "shoulder_depth": 0.00015204406825741756,
+        "mask_adjacent_frac": 0.0,
+        "cuts": {
+          "sde_ge_9": true,
+          "snr_ge_71": false,
+          "transits_ge_3": true,
+          "odd_even_lt_3": true,
+          "depth_ge_300ppm": true,
+          "rp_lt_15re": true,
+          "not_known_relation": true,
+          "secondary_ok": true,
+          "halves_consistent": true,
+          "fold_depth_consistent": true,
+          "shoulder_ok": true,
+          "mask_adjacency_lt_30pct": true
+        },
+        "pass": false
+      }
+    ],
+    "recovered_toi": null,
+    "is_candidate": false
+  },
+  "TIC300743084": {
+    "tid": 300743084,
+    "status": "failed: OSError: [Errno 28] No space left on device"
+  },
+  "TIC298781926": {
+    "tid": 298781926,
+    "status": "failed: OSError: [Errno 28] No space left on device"
+  },
+  "TIC235927666": {
+    "tid": 235927666,
+    "status": "failed: OSError: [Errno 28] No space left on device"
+  },
+  "TIC333805473": {
+    "tid": 333805473,
+    "status": "failed: OSError: [Errno 28] No space left on device"
+  },
+  "TIC299899098": {
+    "tid": 299899098,
+    "status": "failed: OSError: [Errno 28] No space left on device"
+  },
+  "TIC220458752": {
+    "tid": 220458752,
+    "status": "failed: OSError: [Errno 28] No space left on device"
+  },
+  "TIC284889073": {
+    "tid": 284889073,
+    "status": "ok",
+    "n_sectors": 12,
+    "sectors": [
+      40,
+      48,
+      50,
+      53,
+      56,
+      58,
+      73,
+      76,
+      78,
+      81,
+      83,
+      86
+    ],
+    "bin_min": 20,
+    "n_points_binned": 19783,
+    "known": [],
+    "signals": [
+      {
+        "period": 17.06175560411407,
+        "T0": 2392.870062674081,
+        "duration_d": 0.17575320888228432,
+        "depth": 0.005847161716442395,
+        "sde": 9.847111150380496,
+        "snr": 8.822775524453531,
+        "odd_even_mismatch": 1.1159387342063214,
+        "distinct_transits": 15,
+        "rp_rs": 0.07186788468797531,
+        "R_star": 0.289458,
+        "known_relation": null,
+        "secondary_depth": -0.0009695468826924625,
+        "half_depths": [
+          0.005315782946148984,
+          0.0031674760040711902
+        ],
+        "secondary_sigma": -1.8713844723729,
+        "halves_sigma": 1.2100009616329346,
+        "shoulder_depth": 0.0005036950808730012,
+        "mask_adjacent_frac": 0.0,
+        "cuts": {
+          "sde_ge_9": true,
+          "snr_ge_71": true,
+          "transits_ge_3": true,
+          "odd_even_lt_3": true,
+          "depth_ge_300ppm": true,
+          "rp_lt_15re": true,
+          "not_known_relation": true,
+          "secondary_ok": true,
+          "halves_consistent": true,
+          "fold_depth_consistent": true,
+          "shoulder_ok": true,
+          "mask_adjacency_lt_30pct": true
+        },
+        "pass": true
+      },
+      {
+        "period": 15.17501336370396,
+        "T0": 2396.102448418768,
+        "duration_d": 0.14265682539146454,
+        "depth": 0.00590363997047294,
+        "sde": 9.911769172085288,
+        "snr": 8.678059187698269,
+        "odd_even_mismatch": 1.056623880484637,
+        "distinct_transits": 16,
+        "rp_rs": 0.07221413970904703,
+        "R_star": 0.289458,
+        "known_relation": null,
+        "secondary_depth": -0.00013902939269283543,
+        "half_depths": [
+          0.00487351113970802,
+          0.004177890015925612
+        ],
+        "secondary_sigma": -0.3072128265014822,
+        "halves_sigma": 0.49220235401383877,
+        "shoulder_depth": -0.0007516228397425051,
+        "mask_adjacent_frac": 0.0,
+        "cuts": {
+          "sde_ge_9": true,
+          "snr_ge_71": true,
+          "transits_ge_3": true,
+          "odd_even_lt_3": true,
+          "depth_ge_300ppm": true,
+          "rp_lt_15re": true,
+          "not_known_relation": true,
+          "secondary_ok": true,
+          "halves_consistent": true,
+          "fold_depth_consistent": true,
+          "shoulder_ok": true,
+          "mask_adjacency_lt_30pct": true
+        },
+        "pass": true
+      },
+      {
+        "period": 14.095846805420226,
+        "T0": 2398.9310453854246,
+        "duration_d": 0.16110710814209397,
+        "depth": 0.005595492721466089,
+        "sde": 10.527768633423333,
+        "snr": 9.218741933173169,
+        "odd_even_mismatch": 0.4296399218044528,
+        "distinct_transits": 19,
+        "rp_rs": 0.07030423342370674,
+        "R_star": 0.289458,
+        "known_relation": null,
+        "secondary_depth": -0.00013390471885954547,
+        "half_depths": [
+          0.0023240722767405853,
+          0.005184447593398089
+        ],
+        "secondary_sigma": -0.2965529858831642,
+        "halves_sigma": 1.9978850674824506,
+        "shoulder_depth": 0.0002388894059348612,
+        "mask_adjacent_frac": 0.0,
+        "cuts": {
+          "sde_ge_9": true,
+          "snr_ge_71": true,
+          "transits_ge_3": true,
+          "odd_even_lt_3": true,
+          "depth_ge_300ppm": true,
+          "rp_lt_15re": true,
+          "not_known_relation": true,
+          "secondary_ok": true,
+          "halves_consistent": true,
+          "fold_depth_consistent": true,
+          "shoulder_ok": true,
+          "mask_adjacency_lt_30pct": true
+        },
+        "pass": true
+      }
+    ],
+    "recovered_toi": null,
+    "is_candidate": true
+  },
+  "TIC308452360": {
+    "tid": 308452360,
+    "status": "ok",
+    "n_sectors": 12,
+    "sectors": [
+      31,
+      36,
+      37,
+      61,
+      62,
+      65,
+      68,
+      87,
+      88,
+      90,
+      95,
+      98
+    ],
+    "bin_min": 30,
+    "n_points_binned": 12979,
+    "known": [],
+    "signals": [
+      {
+        "period": 0.7059906320762784,
+        "T0": 2144.957111084872,
+        "duration_d": 0.05955713561465249,
+        "depth": 0.018481656649597777,
+        "sde": 89.14852701846559,
+        "snr": 42.4505092157882,
+        "odd_even_mismatch": 0.5017522970602066,
+        "distinct_transits": 385,
+        "rp_rs": 0.12777113670078766,
+        "R_star": 0.289463,
+        "known_relation": null,
+        "secondary_depth": -0.010007601383482001,
+        "half_depths": [
+          0.02120108348556815,
+          0.0201047476936983
+        ],
+        "secondary_sigma": -39.432483400902846,
+        "halves_sigma": 2.0656250125315014,
+        "shoulder_depth": 0.002696984505678568,
+        "mask_adjacent_frac": 0.0,
+        "cuts": {
+          "sde_ge_9": true,
+          "snr_ge_71": true,
+          "transits_ge_3": true,
+          "odd_even_lt_3": true,
+          "depth_ge_300ppm": true,
+          "rp_lt_15re": true,
+          "not_known_relation": true,
+          "secondary_ok": true,
+          "halves_consistent": true,
+          "fold_depth_consistent": true,
+          "shoulder_ok": true,
+          "mask_adjacency_lt_30pct": true
+        },
+        "pass": true
+      },
+      {
+        "period": 0.7059906320762784,
+        "T0": 2144.7191970120693,
+        "duration_d": 0.05955713561465249,
+        "depth": 0.019073402325027633,
+        "sde": 108.3038773823564,
+        "snr": 46.46449915957905,
+        "odd_even_mismatch": 0.2426445715892896,
+        "distinct_transits": 386,
+        "rp_rs": 0.12980050868072285,
+        "R_star": 0.289463,
+        "known_relation": null,
+        "secondary_depth": -0.010512224289542127,
+        "half_depths": [
+          0.020853198044185395,
+          0.019814957359652996
+        ],
+        "secondary_sigma": -41.255497878034376,
+        "halves_sigma": 1.9521511995872962,
+        "shoulder_depth": 0.002978473151808325,
+        "mask_adjacent_frac": 0.0,
+        "cuts": {
+          "sde_ge_9": true,
+          "snr_ge_71": true,
+          "transits_ge_3": true,
+          "odd_even_lt_3": true,
+          "depth_ge_300ppm": true,
+          "rp_lt_15re": true,
+          "not_known_relation": true,
+          "secondary_ok": true,
+          "halves_consistent": true,
+          "fold_depth_consistent": true,
+          "shoulder_ok": true,
+          "mask_adjacency_lt_30pct": true
+        },
+        "pass": true
+      },
+      {
+        "period": 0.7059906320762784,
+        "T0": 2145.1920437783165,
+        "duration_d": 0.05955713561465249,
+        "depth": 0.01947562876028497,
+        "sde": 137.03380195927835,
+        "snr": 66.18897029451239,
+        "odd_even_mismatch": 0.28727007611085614,
+        "distinct_transits": 384,
+        "rp_rs": 0.13116200696689972,
+        "R_star": 0.289463,
+        "known_relation": null,
+        "secondary_depth": -0.010440711908621614,
+        "half_depths": [
+          0.020791470225938746,
+          0.019167539059886662
+        ],
+        "secondary_sigma": -40.9171203740449,
+        "halves_sigma": 2.9314831125150147,
+        "shoulder_depth": 0.0029928071856784033,
+        "mask_adjacent_frac": 0.0,
+        "cuts": {
+          "sde_ge_9": true,
+          "snr_ge_71": true,
+          "transits_ge_3": true,
+          "odd_even_lt_3": true,
+          "depth_ge_300ppm": true,
+          "rp_lt_15re": true,
+          "not_known_relation": true,
+          "secondary_ok": true,
+          "halves_consistent": true,
+          "fold_depth_consistent": true,
+          "shoulder_ok": true,
+          "mask_adjacency_lt_30pct": true
+        },
+        "pass": true
+      }
+    ],
+    "recovered_toi": null,
+    "is_candidate": true
   }
 }
