@@ -17150,5 +17150,9 @@
   "TIC349411935": {
     "tid": 349411935,
     "status": "failed: ProxyError: HTTPSConnectionPool(host='mast.stsci.edu', port=443): Max retries exceeded with url: /api/v0/invoke (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection without response')))"
+  },
+  "TIC389918717": {
+    "tid": 389918717,
+    "status": "failed: ProxyError: HTTPSConnectionPool(host='mast.stsci.edu', port=443): Max retries exceeded with url: /api/v0/invoke (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection without response')))"
   }
 }
