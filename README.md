@@ -66,7 +66,7 @@ Surviving candidates are subjected to explicit kill tests — red-noise surrogat
 
 - TOI-host route: 6,358 hosts across four pools, plus retries.
 - QLP route: three 250-star pools complete (QLP3: 149/250 searched; retry pass over the 101 download failures complete at 101/101 checked, 78 searched, 23 failed again; second retry pass over those 23 complete at 23/23 checked, 22 searched, 1 failed again). QLP4 (250 stars: 249 new plus the one still-owed retry first) is in progress, 177/250 checked at snapshot; the verified reservoir is then exhausted.
-- Kepler/K2: 45 Kaggle kernel versions, hundreds of targets per version; v40 checked 800 targets, v41 checked 302 targets, v42 checked 291 targets, v43 checked 800 targets and v44 checked 686 targets, all with no survivor; v45 running.
+- Kepler/K2: 46 Kaggle kernel versions, hundreds of targets per version; v40 checked 800 targets, v41 checked 302 targets, v42 checked 291 targets, v43 checked 800 targets, v44 checked 686 targets and v45 checked 426 targets, all with no survivor; v46 running.
 - Gate-passing signals rejected as variable stars, eclipsing binaries, systematics or noise number in the hundreds across all routes; rejection records are in [`data/rejected/`](data/rejected/).
 - Two apparent candidates were rediscoveries of known planets (TOI-4556.02, TOI-237 c) and were removed without claim.
 
@@ -197,6 +197,13 @@ All figures in this repository are generated on Kaggle (candidate figures: kerne
 | `figures/vet_KIC9604664_deepvet_v44_kaggle.png` | Kaggle, `planet-vet-graphs-v44` v1, Kepler PDCSAP; rejected Kepler/K2 v44 vet-passer, sinusoidal/broad variable, profile width 11.0× expected |
 | `figures/vet_KIC11349298_deepvet_v44_kaggle.png` | Kaggle, `planet-vet-graphs-v44` v1, Kepler PDCSAP; rejected Kepler/K2 v44 vet-passer, sinusoidal/broad variable, profile width 13.0× expected |
 | `figures/vet_EPIC211549914_deepvet_v44_kaggle.png` | Kaggle, `planet-vet-graphs-v44` v1, K2 PDCSAP; rejected Kepler/K2 v44 vet-passer, sinusoidal/broad variable, profile width 6.4× expected |
+| `figures/vet_KIC8517490_deepvet_v45_kaggle.png` | Kaggle, `planet-vet-graphs-v45` v1, Kepler PDCSAP; rejected Kepler/K2 v45 vet-passer, sinusoidal/broad variable, profile width 12.8× expected |
+| `figures/vet_KIC5639794_deepvet_v45_kaggle.png` | Kaggle, `planet-vet-graphs-v45` v1, Kepler PDCSAP; rejected Kepler/K2 v45 vet-passer, sinusoidal/broad variable, profile width 14.2× expected |
+| `figures/vet_KIC4663267_deepvet_v45_kaggle.png` | Kaggle, `planet-vet-graphs-v45` v1, Kepler PDCSAP; rejected Kepler/K2 v45 vet-passer, sinusoidal/broad variable, profile width 19.7× expected |
+| `figures/vet_KIC8444782_deepvet_v45_kaggle.png` | Kaggle, `planet-vet-graphs-v45` v1, Kepler PDCSAP; rejected Kepler/K2 v45 vet-passer, sinusoidal/broad variable, profile width 15.0× expected |
+| `figures/vet_KIC7206829_deepvet_v45_kaggle.png` | Kaggle, `planet-vet-graphs-v45` v1, Kepler PDCSAP; rejected Kepler/K2 v45 vet-passer, sinusoidal/broad variable, profile width 17.0× expected |
+| `figures/vet_KIC11309346_deepvet_v45_kaggle.png` | Kaggle, `planet-vet-graphs-v45` v1, Kepler PDCSAP; rejected Kepler/K2 v45 vet-passer, sinusoidal/broad variable, profile width 20.7× expected |
+| `figures/vet_KIC1163579_deepvet_v45_kaggle.png` | Kaggle, `planet-vet-graphs-v45` v1, Kepler PDCSAP; rejected Kepler/K2 v45 vet-passer, sinusoidal/broad variable, profile width 11.7× expected |
 
 ## Reproduction
 
