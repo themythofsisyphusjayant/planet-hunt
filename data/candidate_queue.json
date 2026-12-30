@@ -22993,5 +22993,142 @@
     ],
     "recovered_toi": null,
     "is_candidate": true
+  },
+  {
+    "tid": 207501873,
+    "status": "ok",
+    "n_sectors": 12,
+    "sectors": [
+      41,
+      48,
+      50,
+      52,
+      54,
+      58,
+      75,
+      77,
+      79,
+      81,
+      83,
+      86
+    ],
+    "bin_min": 20,
+    "n_points_binned": 19683,
+    "known": [],
+    "signals": [
+      {
+        "period": 20.107531108770658,
+        "T0": 2430.48161923509,
+        "duration_d": 0.17299589092390755,
+        "depth": 0.004333228820545987,
+        "sde": 12.609441777090115,
+        "snr": 10.893935094059117,
+        "odd_even_mismatch": 0.48645896015788265,
+        "distinct_transits": 16,
+        "rp_rs": 0.06186829121730254,
+        "R_star": 0.293284,
+        "known_relation": null,
+        "secondary_depth": -0.00039741669142756564,
+        "half_depths": [
+          0.0022839351513452844,
+          0.0025534854857702793
+        ],
+        "secondary_sigma": -1.1297021793389583,
+        "halves_sigma": 0.25705212227471147,
+        "shoulder_depth": 0.0004770026279721229,
+        "mask_adjacent_frac": 0.0,
+        "cuts": {
+          "sde_ge_9": true,
+          "snr_ge_71": true,
+          "transits_ge_3": true,
+          "odd_even_lt_3": true,
+          "depth_ge_300ppm": true,
+          "rp_lt_15re": true,
+          "not_known_relation": true,
+          "secondary_ok": true,
+          "halves_consistent": true,
+          "fold_depth_consistent": true,
+          "shoulder_ok": true,
+          "mask_adjacency_lt_30pct": true
+        },
+        "pass": true
+      },
+      {
+        "period": 20.41290895967294,
+        "T0": 2433.417061823855,
+        "duration_d": 0.1934150780493524,
+        "depth": 0.0032040384312095327,
+        "sde": 11.55575568587577,
+        "snr": 7.974977869154142,
+        "odd_even_mismatch": 2.9439554238069627,
+        "distinct_transits": 14,
+        "rp_rs": 0.05319994311621414,
+        "R_star": 0.293284,
+        "known_relation": null,
+        "secondary_depth": -0.0005328990466699768,
+        "half_depths": [
+          0.0018971666784944885,
+          0.0019313818030207708
+        ],
+        "secondary_sigma": -1.5353941698574376,
+        "halves_sigma": 0.03712548411285308,
+        "shoulder_depth": 0.0006240936433017374,
+        "mask_adjacent_frac": 0.0,
+        "cuts": {
+          "sde_ge_9": true,
+          "snr_ge_71": true,
+          "transits_ge_3": true,
+          "odd_even_lt_3": true,
+          "depth_ge_300ppm": true,
+          "rp_lt_15re": true,
+          "not_known_relation": true,
+          "secondary_ok": true,
+          "halves_consistent": true,
+          "fold_depth_consistent": true,
+          "shoulder_ok": true,
+          "mask_adjacency_lt_30pct": true
+        },
+        "pass": true
+      },
+      {
+        "period": 13.98832370561333,
+        "T0": 2426.293142559098,
+        "duration_d": 0.16040412259351353,
+        "depth": 0.002846351940736569,
+        "sde": 11.723235124161661,
+        "snr": 7.42816400589261,
+        "odd_even_mismatch": 0.7385573999837837,
+        "distinct_transits": 19,
+        "rp_rs": 0.05014257220816096,
+        "R_star": 0.293284,
+        "known_relation": null,
+        "secondary_depth": 0.0005551002097460289,
+        "half_depths": [
+          0.0009612959429053936,
+          0.002577315481572695
+        ],
+        "secondary_sigma": 1.67531490561638,
+        "halves_sigma": 2.2236477978417537,
+        "shoulder_depth": 0.0006742100923431416,
+        "mask_adjacent_frac": 0.0,
+        "cuts": {
+          "sde_ge_9": true,
+          "snr_ge_71": true,
+          "transits_ge_3": true,
+          "odd_even_lt_3": true,
+          "depth_ge_300ppm": true,
+          "rp_lt_15re": true,
+          "not_known_relation": true,
+          "secondary_ok": true,
+          "halves_consistent": true,
+          "fold_depth_consistent": true,
+          "shoulder_ok": false,
+          "mask_adjacency_lt_30pct": true
+        },
+        "pass": false
+      }
+    ],
+    "recovered_toi": null,
+    "is_candidate": true
   }
 ]
