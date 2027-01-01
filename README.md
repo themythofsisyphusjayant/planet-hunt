@@ -271,6 +271,17 @@ All figures in this repository are generated on Kaggle (candidate figures: kerne
 | `figures/vet_KIC6853613_deepvet_v51_kaggle.png` | Kaggle, `planet-vet-graphs-v51` v1, Kepler PDCSAP; rejected Kepler/K2 v51 vet-passer, broad variable, profile width 6.0× expected |
 | `figures/vet_KIC10337441_deepvet_v51_kaggle.png` | Kaggle, `planet-vet-graphs-v51` v1, Kepler PDCSAP; rejected Kepler/K2 v51 vet-passer, sinusoidal/broad variable, profile width 17.8× expected |
 | `figures/vet_KIC10354593_deepvet_v51_kaggle.png` | Kaggle, `planet-vet-graphs-v51` v1, Kepler PDCSAP; rejected Kepler/K2 v51 vet-passer, sinusoidal/broad variable, profile width 17.2× expected |
+| `figures/vet_KIC4851785_deepvet_v52_kaggle.png` | Kaggle, `planet-vet-graphs-v52` v1, Kepler PDCSAP; rejected Kepler/K2 v52 vet-passer, sinusoidal/broad variable, profile width 21.9× expected |
+| `figures/vet_KIC7035681_deepvet_v52_kaggle.png` | Kaggle, `planet-vet-graphs-v52` v1, Kepler PDCSAP; rejected Kepler/K2 v52 vet-passer, broad variable, profile width 13.8× expected |
+| `figures/vet_KIC8035580_deepvet_v52_kaggle.png` | Kaggle, `planet-vet-graphs-v52` v1, Kepler PDCSAP; rejected Kepler/K2 v52 vet-passer, sinusoidal/broad variable, profile width 11.0× expected |
+| `figures/vet_KIC4175803_deepvet_v52_kaggle.png` | Kaggle, `planet-vet-graphs-v52` v1, Kepler PDCSAP; rejected Kepler/K2 v52 vet-passer, sinusoidal/broad variable, profile width 6.0× expected |
+| `figures/vet_KIC10079027_deepvet_v52_kaggle.png` | Kaggle, `planet-vet-graphs-v52` v1, Kepler PDCSAP; rejected Kepler/K2 v52 vet-passer, sinusoidal/broad variable, profile width 9.5× expected |
+| `figures/vet_KIC7661154_deepvet_v52_kaggle.png` | Kaggle, `planet-vet-graphs-v52` v1, Kepler PDCSAP; rejected Kepler/K2 v52 vet-passer, sinusoidal/broad variable, profile width 13.5× expected |
+| `figures/vet_KIC10480267_deepvet_v52_kaggle.png` | Kaggle, `planet-vet-graphs-v52` v1, Kepler PDCSAP; rejected Kepler/K2 v52 vet-passer, sinusoidal/broad variable, profile width 10.6× expected |
+| `figures/vet_EPIC211967293_deepvet_v52_kaggle.png` | Kaggle, `planet-vet-graphs-v52` v1, K2 PDCSAP; rejected Kepler/K2 v52 vet-passer, sinusoidal/broad variable, profile width 17.3× expected |
+| `figures/vet_EPIC231229765_deepvet_v52_kaggle.png` | Kaggle, `planet-vet-graphs-v52` v1, K2 PDCSAP; rejected Kepler/K2 v52 vet-passer, narrow profile but odd/even depths 267/743 ppm mismatched, profile width 0.9× expected |
+| `figures/vet_EPIC211707161_deepvet_v52_kaggle.png` | Kaggle, `planet-vet-graphs-v52` v1, K2 PDCSAP; rejected Kepler/K2 v52 vet-passer, sinusoidal/broad variable, profile width 9.7× expected |
+| `figures/vet_EPIC211594541_deepvet_v52_kaggle.png` | Kaggle, `planet-vet-graphs-v52` v1, K2 PDCSAP; rejected Kepler/K2 v52 vet-passer, sinusoidal/broad variable, profile width 13.7× expected |
 
 ## Reproduction
 
