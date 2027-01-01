@@ -260,6 +260,11 @@ All figures in this repository are generated on Kaggle (candidate figures: kerne
 | `figures/vet_EPIC211393879_deepvet_v49_kaggle.png` | Kaggle, `planet-vet-graphs-v49` v1, K2 PDCSAP; rejected Kepler/K2 v49 vet-passer, narrow spike on a sinusoidal wave, profile width 0.16× expected |
 | `figures/vet_EPIC211998346_deepvet_v49_kaggle.png` | Kaggle, `planet-vet-graphs-v49` v1, K2 PDCSAP; rejected Kepler/K2 v49 vet-passer, sinusoidal/broad variable, profile width 11.2× expected |
 | `figures/vet_EPIC223023882_deepvet_v49_kaggle.png` | Kaggle, `planet-vet-graphs-v49` v1, K2 PDCSAP; rejected Kepler/K2 v49 vet-passer, sinusoidal/broad variable, profile width 6.6× expected |
+| `figures/vet_KIC12024612_deepvet_v50_kaggle.png` | Kaggle, `planet-vet-graphs-v50` v1, Kepler PDCSAP; rejected Kepler/K2 v50 vet-passer, broad variable, profile width 7.6× expected |
+| `figures/vet_KIC10813313_deepvet_v50_kaggle.png` | Kaggle, `planet-vet-graphs-v50` v1, Kepler PDCSAP; rejected Kepler/K2 v50 vet-passer, sinusoidal/broad variable, profile width 20.8× expected |
+| `figures/vet_KIC11412853_deepvet_v50_kaggle.png` | Kaggle, `planet-vet-graphs-v50` v1, Kepler PDCSAP; rejected Kepler/K2 v50 vet-passer, narrow spike on 2 quarters of data, profile width 0.17× expected |
+| `figures/vet_KIC5396800_deepvet_v50_kaggle.png` | Kaggle, `planet-vet-graphs-v50` v1, Kepler PDCSAP; rejected Kepler/K2 v50 vet-passer, sinusoidal/broad variable, profile width 18.1× expected |
+| `figures/vet_EPIC204107770_deepvet_v50_kaggle.png` | Kaggle, `planet-vet-graphs-v50` v1, K2 PDCSAP; rejected Kepler/K2 v50 vet-passer, sinusoidal/broad variable, profile width 6.6× expected |
 
 ## Reproduction
 
