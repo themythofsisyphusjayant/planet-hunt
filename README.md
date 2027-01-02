@@ -300,6 +300,13 @@ All figures in this repository are generated on Kaggle (candidate figures: kerne
 | `figures/vet_KIC8329425_deepvet_v54_kaggle.png` | Kaggle, `planet-vet-graphs-v54` v1, Kepler PDCSAP; rejected Kepler/K2 v54 vet-passer, sinusoidal/broad variable, profile width 16.1× expected |
 | `figures/vet_KIC7582454_deepvet_v54_kaggle.png` | Kaggle, `planet-vet-graphs-v54` v1, Kepler PDCSAP; rejected Kepler/K2 v54 vet-passer, narrow profile (0.9× expected) but sine amplitude 2,061 ppm comparable to dip, sinusoidal variable |
 | `figures/vet_KIC11362351_deepvet_v54_kaggle.png` | Kaggle, `planet-vet-graphs-v54` v1, Kepler PDCSAP; rejected Kepler/K2 v54 vet-passer, sinusoidal/broad variable, profile width 16.4× expected |
+| `figures/vet_KIC5352151_deepvet_v55_kaggle.png` | Kaggle, `planet-vet-graphs-v55` v1, Kepler PDCSAP; rejected Kepler/K2 v55 vet-passer, sinusoidal/broad variable, profile width 14.6× expected |
+| `figures/vet_KIC8168324_deepvet_v55_kaggle.png` | Kaggle, `planet-vet-graphs-v55` v1, Kepler PDCSAP; rejected Kepler/K2 v55 vet-passer, broad sinusoidal waveform, sine amplitude 326 ppm comparable to dip |
+| `figures/vet_KIC5459300_deepvet_v55_kaggle.png` | Kaggle, `planet-vet-graphs-v55` v1, Kepler PDCSAP; rejected Kepler/K2 v55 vet-passer, sinusoidal/broad variable, profile width 14.2× expected |
+| `figures/vet_KIC10388910_deepvet_v55_kaggle.png` | Kaggle, `planet-vet-graphs-v55` v1, Kepler PDCSAP; rejected Kepler/K2 v55 vet-passer, sinusoidal/broad variable, profile width 17.6× expected |
+| `figures/vet_KIC6782515_deepvet_v55_kaggle.png` | Kaggle, `planet-vet-graphs-v55` v1, Kepler PDCSAP; rejected Kepler/K2 v55 vet-passer, sinusoidal/broad variable, profile width 17.2× expected |
+| `figures/vet_KIC3448150_deepvet_v55_kaggle.png` | Kaggle, `planet-vet-graphs-v55` v1, Kepler PDCSAP; rejected Kepler/K2 v55 vet-passer, sinusoidal/broad variable, profile width 7.5× expected |
+| `figures/vet_EPIC211958106_deepvet_v55_kaggle.png` | Kaggle, `planet-vet-graphs-v55` v1, K2 PDCSAP; rejected Kepler/K2 v55 vet-passer, sinusoidal/broad variable, profile width 10.1× expected |
 
 ## Reproduction
 
