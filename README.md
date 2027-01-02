@@ -292,6 +292,14 @@ All figures in this repository are generated on Kaggle (candidate figures: kerne
 | `figures/vet_KIC4459448_deepvet_v53_kaggle.png` | Kaggle, `planet-vet-graphs-v53` v1, Kepler PDCSAP; rejected Kepler/K2 v53 vet-passer, sinusoidal/broad variable, profile width 11.6× expected |
 | `figures/vet_EPIC211995288_deepvet_v53_kaggle.png` | Kaggle, `planet-vet-graphs-v53` v1, K2 PDCSAP; rejected Kepler/K2 v53 vet-passer, sinusoidal/broad variable, profile width 13.3× expected |
 | `figures/vet_EPIC211926132_deepvet_v53_kaggle.png` | Kaggle, `planet-vet-graphs-v53` v1, K2 PDCSAP; rejected Kepler/K2 v53 vet-passer, sinusoidal/broad variable, profile width 6.8× expected |
+| `figures/vet_KIC10603707_deepvet_v54_kaggle.png` | Kaggle, `planet-vet-graphs-v54` v1, Kepler PDCSAP; rejected Kepler/K2 v54 vet-passer, sinusoidal/broad variable, profile width 12.5× expected |
+| `figures/vet_KIC6867704_deepvet_v54_kaggle.png` | Kaggle, `planet-vet-graphs-v54` v1, Kepler PDCSAP; rejected Kepler/K2 v54 vet-passer, sinusoidal/broad variable, profile width 11.4× expected |
+| `figures/vet_KIC8355207_deepvet_v54_kaggle.png` | Kaggle, `planet-vet-graphs-v54` v1, Kepler PDCSAP; rejected Kepler/K2 v54 vet-passer, sinusoidal/broad variable, profile width 22.4× expected |
+| `figures/vet_KIC6231301_deepvet_v54_kaggle.png` | Kaggle, `planet-vet-graphs-v54` v1, Kepler PDCSAP; rejected Kepler/K2 v54 vet-passer, sinusoidal/broad variable, profile width 17.0× expected |
+| `figures/vet_KIC7119522_deepvet_v54_kaggle.png` | Kaggle, `planet-vet-graphs-v54` v1, Kepler PDCSAP; rejected Kepler/K2 v54 vet-passer, sinusoidal/broad variable, profile width 15.0× expected |
+| `figures/vet_KIC8329425_deepvet_v54_kaggle.png` | Kaggle, `planet-vet-graphs-v54` v1, Kepler PDCSAP; rejected Kepler/K2 v54 vet-passer, sinusoidal/broad variable, profile width 16.1× expected |
+| `figures/vet_KIC7582454_deepvet_v54_kaggle.png` | Kaggle, `planet-vet-graphs-v54` v1, Kepler PDCSAP; rejected Kepler/K2 v54 vet-passer, narrow profile (0.9× expected) but sine amplitude 2,061 ppm comparable to dip, sinusoidal variable |
+| `figures/vet_KIC11362351_deepvet_v54_kaggle.png` | Kaggle, `planet-vet-graphs-v54` v1, Kepler PDCSAP; rejected Kepler/K2 v54 vet-passer, sinusoidal/broad variable, profile width 16.4× expected |
 
 ## Reproduction
 
